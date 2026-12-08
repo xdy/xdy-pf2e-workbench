@@ -1,0 +1,79 @@
+{
+    "name": "Aura: Anthem",
+    "type": "effect",
+    "img": "icons/magic/sonic/bell-alarm-red-purple.webp",
+    "effects": [],
+    "folder": "EAnrqTQqTri4NwlI",
+    "flags": {},
+    "system": {
+        "description": {
+            "gm": "",
+            "value": "<p>A 'good enough' aura for @UUID[Compendium.sf2e.spells.Item.smCC1LNhMb7Z1lrU]{Anthem}. The spell affects your bonded creatures, which the system doesn't track, so this aura gives the effect to all allies in the area.</p>\n<p>Lasts 1 round; reapply or extend it each time you Sustain the spell.</p>"
+        },
+        "rules": [
+            {
+                "key": "Aura",
+                "slug": "aura-anthem",
+                "radius": 60,
+                "traits": [
+                    "emotion",
+                    "mental"
+                ],
+                "level": "ceil(@actor.level/2)",
+                "effects": [
+                    {
+                        "uuid": "Compendium.sf2e.spell-effects.Item.VacLbml5QIO0jqlO",
+                        "affects": "allies"
+                    }
+                ]
+            }
+        ],
+        "slug": null,
+        "traits": {
+            "otherTags": [],
+            "value": [],
+            "rarity": "common"
+        },
+        "publication": {
+            "title": "",
+            "authors": "",
+            "license": "ORC",
+            "remaster": true
+        },
+        "level": {
+            "value": 1
+        },
+        "duration": {
+            "value": 1,
+            "unit": "rounds",
+            "expiry": "turn-start",
+            "sustained": true
+        },
+        "start": {
+            "value": 0,
+            "initiative": null
+        },
+        "tokenIcon": {
+            "show": true
+        },
+        "badge": null,
+        "context": null,
+        "unidentified": false
+    },
+    "ownership": {
+        "default": 0
+    },
+    "_stats": {
+        "systemId": "sf2e",
+        "systemVersion": "1.7.2",
+        "coreVersion": "14.371",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+    },
+    "_id": "dWbE9X5bsVMqiMUn",
+    "sort": 160000,
+    "_key": "!items!dWbE9X5bsVMqiMUn"
+}
