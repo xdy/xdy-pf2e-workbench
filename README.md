@@ -188,7 +188,8 @@ hooks.
     * The compendium "PF2e Workbench Items (xdy-pf2e-workbench-items)" contains a few useful effects and items:
         * Aura effects for Courageous Anthem and Rallying Anthem that automatically
           apply the effect to tokens within the aura. (Technically these not all these should be auras, but, close
-          enough... Courageous Anthem and Rallying Anthem's effect can pass through walls that allow sound to pass)
+          enough... Courageous Anthem and Rallying Anthem's effect can pass through walls that allow sound to pass).
+        * Aura: Anthem (SF2e Mystic) applies Spell Effect: Anthem to allies within 60 ft. 
         * Effect for Dirge of Doom that you can give to targets to give them frightened and not let the automated
           frightened removal reduce frightened below 1.
         * Effect: Minium Frightened that you can give to targets to not let the automated frightened removal reduce
