@@ -1,3 +1,10 @@
+## [7.7.6](https://github.com/xdy/xdy-pf2e-workbench/compare/v7.7.5...v7.7.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* Adds support for Aura: Anthem (SF2e Mystic) courtesy of MichaelB. Update dependencies. ([5f7d2e8](https://github.com/xdy/xdy-pf2e-workbench/commit/5f7d2e812577d3ee6ce993230cc19702acde0b64))
+
 ## [7.7.5](https://github.com/xdy/xdy-pf2e-workbench/compare/v7.7.4...v7.7.5) (2026-09-04)
 
 
