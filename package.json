@@ -45,7 +45,7 @@
         "@eslint/eslintrc": "^3.3.7",
         "@eslint/js": "^10.0.1",
         "@foundryvtt/foundryvtt-cli": "github:xyzzy42/foundryvtt-cli#objects",
-        "@playwright/test": "^1.65.2",
+        "@playwright/test": "^1.66.0",
         "@semantic-release/changelog": "^7.0.0",
         "@semantic-release/commit-analyzer": "^13.0.1",
         "@semantic-release/exec": "^7.1.0",
