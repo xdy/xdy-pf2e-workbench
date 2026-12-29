@@ -1,29 +1,29 @@
 {
   "xdy-pf2e-workbench": {
-    "effectItem": "Efekt Przedmiotu",
+    "effectItem": "Przedmiot typu „Efekt”",
     "npcRoller": {
-      "title": "Tworzenie NPC",
-      "button-label": "Tworzenie NPC",
+      "title": "Generator BN",
+      "button-label": "Generator BN",
       "nav-labels": {
         "strike": "Ataki",
         "damage": "Obrażenia",
         "ac": "Klasa Pancerza",
         "save": "Rzuty obronne",
-        "hp": "Punkty Wytrzymałości",
+        "hp": "HP",
         "spell": "Zaklęcie",
         "dc": "ST",
         "areaDamage": "Obrażenia obszarowe",
         "perception": "Percepcja",
-        "abilityScore": "Wartość Atrybutów",
+        "abilityScore": "Wartości atrybutów",
         "skill": "Umiejętności"
       }
     },
-    "spellCardNotFound": "Nie odnaleziono karty zaklęcia. Użyto {spell} na minimalnym poziomie tego zaklęcia.",
+    "spellCardNotFound": "Nie znaleziono karty zaklęcia. Zaklęcie „{spell}” zostanie rzucone na najniższym dostępnym dla niego poziomie.",
     "effects": {
       "orcFerocityUsed": "Użyto Orkowej Zaciekłości",
-      "bounceBackUsed": "Użyto Dojście do Siebie",
-      "numbToDeathUsed": "Użyto Odrętwiały na Śmierć",
-      "deliberateDeathUsed": "Użyto Przemyślana Śmierć"
+      "bounceBackUsed": "Użyto zdolności „Dojście do Siebie”",
+      "numbToDeathUsed": "Użyto zdolności „Odrętwiały na Śmierć”",
+      "deliberateDeathUsed": "Użyto zdolności „Przemyślana Śmierć”"
     },
     "macros": {
       "basicActionMacros": {
@@ -33,37 +33,37 @@
         "explorationShort": "E",
         "downtimeShort": "D",
         "bamTabview": {
-          "name": "BAM: Użyj układu z zakładkami",
-          "hint": "Użyj układu kart dla okna dialogowego Makra Akcji Podstawowych."
+          "name": "BAM: Użyj zakładek",
+          "hint": "Uporządkuj makra podstawowych akcji w zakładkach."
         },
         "bamShowUnusable": {
-          "name": "BAM: Pokaż akcje, których nie można użyć.",
-          "hint": "Czy pokazać akcje, których nie można użyć, ponieważ postać nie jest w nich wytrenowana."
+          "name": "BAM: Pokazuj niedostępne akcje.",
+          "hint": "Pokazuj również akcje niedostępne z powodu braku wyszkolenia postaci."
         },
-        "noActorSelected": "Nie wybrano postaci, npc ani chowańca",
-        "gmMustImport": "MG musi kliknąć prawym przyciskiem myszy na kompendium xdy-pf2e-workbench-macros i wybrać opcję \"Importuj całą zawartość\" i upewnić się, że podczas importowania zaznaczona jest opcja \"Zachowaj identyfikatory dokumentów\".",
+        "noActorSelected": "Nie zaznaczono postaci gracza, bohatera niezależnego ani chowańca",
+        "gmMustImport": "MG musi kliknąć prawym przyciskiem myszy kompendium xdy-pf2e-workbench-macros, wybrać „Importuj całą zawartość” i zaznaczyć przy imporcie opcję „Zachowaj identyfikatory dokumentów”.",
         "cancel": "Anuluj",
-        "YouAreTheBestInYourParty": "Najwyższy wynik w drużynie",
+        "YouAreTheBestInYourParty": "Masz najwyższą premię w drużynie",
         "agileTrait": "(Zwinny)",
         "settings": {
           "showBestBonus": {
-            "name": "BAM: Pokazuj czy to najlepszy wynik w drużynie w Makra Akcji Podstawowych",
-            "hint": "Wyświetlanie informacji o tym, czy wybrany aktor ma najlepszy wynik w oknie dialogowym Makra Akcji Podstawowych"
+            "name": "BAM: Wyróżniaj najwyższą premię w drużynie",
+            "hint": "Pokazuj w oknie makr podstawowych akcji, czy wybrany aktor ma najwyższą premię w drużynie"
           }
         },
-        "macroNotFound": "Makro {macroName} nie znalezione",
-        "compendiumNotFound": "Kompendium {compendiumName} nie znalezione",
+        "macroNotFound": "Nie znaleziono makra „{macroName}”",
+        "compendiumNotFound": "Nie znaleziono kompendium „{compendiumName}”",
         "actions": {
-          "AdministerFirstAidStabilize": "Pierwsza pomoc - Stabilizacja",
-          "AdministerFirstAidStopBleeding": "Pierwsza pomoc - Krwotok",
+          "AdministerFirstAidStabilize": "Pierwsza pomoc – Stabilizuj",
+          "AdministerFirstAidStopBleeding": "Pierwsza pomoc – Zatrzymaj krwotok",
           "AidToggle": "Wsparcie (aktywuj)",
           "AidASE": "Wsparcie (makro ASE)",
-          "AidPF2eMacros": "Wsparcie (Makra PF2e)",
-          "AvoidNotice": "Unikanie Wykrycia",
+          "AidPF2eMacros": "Wsparcie (makra PF2e)",
+          "AvoidNotice": "Unikanie wykrycia",
           "Balance": "Balansowanie",
           "Climb": "Wspinanie",
           "Coerce": "Przymuszenie",
-          "CommandAnAnimal": "Rozkazywanie Zwierzęciu",
+          "CommandAnAnimal": "Rozkazywanie zwierzęciu",
           "ConcealAnObject": "Ukrycie przedmiotu",
           "Craft": "Wytwarzanie",
           "CreateADiversionDistractingWords": "Dywersja - Rozpraszające słowa",
@@ -74,17 +74,17 @@
           "DecipherWritingOccultism": "Rozszyfrowanie pisma - Okultyzm",
           "DecipherWritingReligion": "Rozszyfrowanie pisma - Religia",
           "DecipherWritingSociety": "Rozszyfrowanie pisma - Społeczeństwo",
-          "Demoralize": "Demoralizacja",
+          "Demoralize": "Przestraszenie",
           "DisableDevice": "Unieszkodliwienie urządzenia",
           "Disarm": "Rozbrojenie",
-          "Escape": "Uwolnienie",
+          "Escape": "Wyrwanie się",
           "Feint": "Finta",
           "FollowTheExpertToggle": "Podążanie za ekspertem (aktywuj)",
-          "ForceOpen": "Siłowe Otwarcie",
+          "ForceOpen": "Siłowe otwarcie",
           "GatherInformation": "Zbieranie informacji",
           "Grapple": "Chwytanie",
           "Hide": "Ukrywanie",
-          "Impersonate": "Naśladowanie",
+          "Impersonate": "Podszywanie się",
           "JumpHigh": "Skok wzwyż",
           "JumpLong": "Skok w dal",
           "Lie": "Kłamstwo",
@@ -106,454 +106,455 @@
           "Squeeze": "Przeciskanie się",
           "Steal": "Kradzież",
           "SubsistSociety": "Przeżycie - Społeczeństwo",
-          "SubsistSurvival": "Przeżycie - Natura",
+          "SubsistSurvival": "Przeżycie – Sztuka przetrwania",
           "Swim": "Pływanie",
-          "TakeCoverToggle": "Znajdź osłonę (aktywuj)",
+          "TakeCoverToggle": "Osłonięcie się (aktywuj)",
           "Track": "Tropienie",
           "TreatDisease": "Leczenie choroby",
-          "TreatPoison": "Leczenie trucizny",
+          "TreatPoison": "Leczenie zatrucia",
           "TreatWounds": "Leczenie ran",
           "Trip": "Przewracanie",
-          "TumbleThrough": "Przedzieranie się"
+          "TumbleThrough": "Przepychanie się"
         }
       },
       "buildNpcSpellbookJournal": {
-        "title": "Tworzenie księgi zaklęć NPC",
-        "noSpellcastingEntry": "Musisz mieć otwartą i wybraną kartę postaci NPC lub wybrany pojedynczy token NPC. Ponadto wspomniany NPC musi mieć wpis dotyczący rzucania zaklęć.",
+        "title": "Utwórz wpis w dzienniku z księgą zaklęć bohatera niezależnego",
+        "noSpellcastingEntry": "Otwórz i uaktywnij kartę bohatera niezależnego lub zaznacz jeden jego token. Bohater musi mieć na karcie sekcję rzucania zaklęć.",
         "generatedSpellbookFor": "Wygenerowano księgę zaklęć dla {name}"
       },
       "recallKnowledge": {
         "breakdown": {
-          "name": "Przywołanie Wiedzy: Pokaż podziały rzutów",
-          "hint": "Pokaż podział modyfikatorów zastosowanych do każdej umiejętności w wierszu poniżej wyniku.",
+          "name": "Przywołanie Wiedzy: Pokaż składniki rzutu",
+          "hint": "Pod wynikiem każdej umiejętności pokaż listę zastosowanych modyfikatorów.",
           "all": "Wszystkie modyfikatory",
-          "extra": "Dodatkowe modyfikatory; pomiń umiejętności i biegłość",
+          "extra": "Dodatkowe modyfikatory bez umiejętności i biegłości",
           "none": "Nie pokazuj żadnych modyfikatorów"
         }
       },
       "refocus": {
-        "regains": "Odzyskuje {focus} Punkty Skupienia.",
-        "notPsychic": "zużywa przynajmniej {regain} Punkty Skupienia",
-        "isPsychic": "zużywa Punkty Skupienia wyłącznie by amplifikować sztuczki psi lub zasilić psioniczne zdolności",
-        "regainOne": "Odzyskaj 1 Punkt Skupienia.",
-        "disabled": "Wyłączona z powodu braku możliwości odzyskania więcej niż 1 Punktu Skupienia.",
-        "enabled": "Odzyskaj {regain} Punktów Skupienia. <br/>Kliknij<b>TYLKO</b> jeśli masz {details} od ostatniego Ponownego Skupienia.",
+        "regains": "Liczba odzyskanych punktów skupienia: {focus}.",
+        "notPsychic": "liczba wydanych punktów skupienia wyniosła co najmniej {regain}",
+        "isPsychic": "punkty skupienia służyły wyłącznie do wzmacniania sztuczek psi lub zasilania zdolności psionicznych",
+        "regainOne": "Odzyskaj 1 punkt skupienia.",
+        "disabled": "Opcja niedostępna, ponieważ nie możesz odzyskać więcej niż 1 punktu skupienia.",
+        "enabled": "Odzyskaj punkty skupienia w liczbie {regain}.<br/>Kliknij <b>TYLKO</b> wtedy, gdy od ostatniego Ponownego Skupienia {details}.",
         "one": "jeden",
         "selectOneActor": "Musisz wybrać jednego aktora."
       }
     },
     "modules": {
-      "pf2e-sheet-skill-actions": "Moduł pf2e-sheet-skill-actions nie jest już utrzymywany, wszystkie jego funkcje są częścią Workbencha, prosimy o jego wyłączenie.",
-      "pf2e-toolbox": "Moduł pf2e-toolbox nie jest już utrzymywany, większość jego funkcji jest częścią Workbencha, prosimy o jego wyłączenie.",
-      "multilevel-tokens": "Moduł Multilevel Tokens (i prawdopodobnie inne moduły, które teleportują tokeny) mogą mieć problemy z teleportacją, ponieważ włączono opcjonalne ustawienie Workbench, aby zmienić animację tokenów."
+      "pf2e-sheet-skill-actions": "Moduł pf2e-sheet-skill-actions nie jest już rozwijany. Wszystkie jego funkcje są dostępne w Workbench, więc wyłącz ten moduł.",
+      "pf2e-toolbox": "Moduł pf2e-toolbox nie jest już rozwijany. Większość jego funkcji jest dostępna w Workbench, więc wyłącz ten moduł.",
+      "multilevel-tokens": "Zmiana animacji tokenów w ustawieniach Workbench może zakłócać działanie modułu Multilevel Tokens i innych modułów teleportujących tokeny."
     },
     "SETTINGS": {
       "actionsReminderAllow": {
         "all": "Wszystko",
         "gm": "MG",
-        "hint": "Zaznacz, aby wyświetlić liczbę przypomnień o działaniach jako wiadomość czatu.",
-        "name": "Kto otrzymuje przypomnienie o działaniach",
+        "hint": "Zaznacz, aby wyświetlać na czacie przypomnienie o liczbie akcji.",
+        "name": "Odbiorcy przypomnienia o akcjach",
         "none": "Brak",
-        "players": "Gracze"
+        "players": "Osoby grające"
       },
       "addUserTargets": {
         "addFor": "Dodaj cele dla",
-        "clearFor": "Wyczyść cele dla",
-        "hint": "Powiązanie klawiszy w celu dodania wybranych i najechanych tokenów do celów wybranego użytkownika.",
+        "clearFor": "Usuń zaznaczenie celów dla",
+        "hint": "Skrót klawiszowy dodający do celów wybranego użytkownika zaznaczone tokeny oraz token pod kursorem.",
         "name": "Dodaj cele użytkownika",
-        "title": "Wybierz użytkownika, dla którego chcesz dodać cele"
+        "title": "Wybierz użytkownika, dla którego chcesz dodać cele",
+        "userLabel": "Użytkownik"
       },
       "applyPersistentDamage": {
-        "hint": "Ustawienie świata do automatycznego nakładania trwałych obrażeń.",
-        "name": "Automatyczne nakładanie trwałych obrażeń."
+        "hint": "Ustawienie świata, które automatycznie uwzględnia obrażenia trwałe.",
+        "name": "Automatycznie stosuj obrażenia trwałe."
       },
       "applyPersistentDamageRecoveryRoll": {
-        "hint": "... a następnie automatycznie rzuci test trwałych obrażeń. Wymaga włączenia powyższego ustawienia.",
-        "name": "... a następnie automatycznie rzuci test trwałych obrażeń."
+        "hint": "... a następnie automatycznie wykonaj test zakończenia obrażeń trwałych. Wymaga włączenia powyższej opcji.",
+        "name": "... a następnie automatycznie wykonaj test zakończenia obrażeń trwałych."
       },
       "applyPersistentHealing": {
-        "hint": "Ustawienie świata, aby automatycznie stosować trwałe leczenie rzucane przez system.",
-        "name": "Automatycznie zastosuj trwałe leczenie używane przez system.",
-        "wasHealed": "Leczenie {healing} zostało zastosowane automatycznie."
+        "hint": "Ustawienie świata, które automatycznie stosuje wyniki systemowych rzutów na leczenie ciągłe.",
+        "name": "Automatycznie stosuj wyniki systemowych rzutów na leczenie ciągłe.",
+        "wasHealed": "Automatycznie zastosowano leczenie o wartości {healing}."
       },
       "autoCollapseItemChatCardContent": {
-        "collapsedDefault": "Domyślnie zwinięte, kliknij tytuł, aby rozwinąć.",
-        "hint": "Ustawienie klienta, aby automatycznie zwijać zawartość karty czatu przedmiotu (z wyjątkiem akcji i ataków, patrz poniżej).",
-        "name": "Automatycznie zwijaj zawartość karty czatu elementu.",
-        "noCollapse": "Nigdy się nie zwijaj",
-        "nonCollapsedDefault": "Domyślnie rozwinięty, kliknij tytuł, aby zwinąć."
+        "collapsedDefault": "Domyślnie zwinięta. Kliknij tytuł, aby rozwinąć.",
+        "hint": "Ustawienie lokalne, które automatycznie zwija treść kart przedmiotów na czacie (akcje i ataki mają osobne ustawienia poniżej).",
+        "name": "Automatycznie zwijaj treść kart przedmiotów na czacie.",
+        "noCollapse": "Nigdy nie zwijaj",
+        "nonCollapsedDefault": "Domyślnie rozwinięta. Kliknij tytuł, aby zwinąć."
       },
       "autoCollapseItemChatCardMoveEffectLinks": {
-        "hint": "... ale przenieś wszystkie linki do efektów przedmiotów poza zwiniętą część karty, gdy jest ona domyślnie zwinięta",
-        "name": "... ale pokaż linki do efektów"
+        "hint": "... ale na domyślnie zwiniętych kartach przenieś odnośniki do efektów poza zwijaną część",
+        "name": "... ale pokazuj odnośniki do efektów"
       },
       "autoCollapseItemActionChatCardContent": {
-        "collapsedDefault": "Domyślnie zwinięte, kliknij tytuł, aby rozwinąć.",
-        "hint": "Ustawienie klienta, aby automatycznie zwijać zawartość karty czatu akcji.",
-        "name": "Automatycznie zwijaj zawartość karty czatu akcji.",
-        "noCollapse": "Nigdy się nie zwijaj",
-        "nonCollapsedDefault": "Domyślnie rozwinięty, kliknij tytuł, aby zwinąć."
+        "collapsedDefault": "Domyślnie zwinięta. Kliknij tytuł, aby rozwinąć.",
+        "hint": "Ustawienie lokalne, które automatycznie zwija treść kart akcji na czacie.",
+        "name": "Automatycznie zwijaj treść kart akcji na czacie.",
+        "noCollapse": "Nigdy nie zwijaj",
+        "nonCollapsedDefault": "Domyślnie rozwinięta. Kliknij tytuł, aby zwinąć."
       },
       "autoCollapseItemAttackChatCardContent": {
-        "collapsedDefault": "Domyślnie zwinięte, kliknij tytuł, aby rozwinąć.",
-        "hint": "Ustawienie klienta, aby automatycznie zwijać zawartość karty czatu ataku.",
-        "name": "Automatycznie zwijaj zawartość karty czatu ataku.",
-        "noCollapse": "Nigdy się nie zwijaj",
-        "nonCollapsedDefault": "Domyślnie rozwinięty, kliknij tytuł, aby zwinąć."
+        "collapsedDefault": "Domyślnie zwinięta. Kliknij tytuł, aby rozwinąć.",
+        "hint": "Ustawienie lokalne, które automatycznie zwija treść kart ataków na czacie.",
+        "name": "Automatycznie zwijaj treść kart ataków na czacie.",
+        "noCollapse": "Nigdy nie zwijaj",
+        "nonCollapsedDefault": "Domyślnie rozwinięta. Kliknij tytuł, aby zwinąć."
       },
       "dropHeldItemsOnBecomingUnconscious": {
-        "hint": "Postacie automatycznie upuszczają trzymane przedmioty, gdy tracą przytomność (z wyjątkiem tarcz, które są noszone, a nie trzymane).",
+        "hint": "Po utracie przytomności postacie automatycznie upuszczają trzymane przedmioty (wyjątkiem są tarcze, których status zmienia się z „trzymana” na „noszona”).",
         "name": "Postacie automatycznie upuszczają trzymane przedmioty po utracie przytomności.",
-        "message": "{name} stracił kontrolę nad: {items}"
+        "message": "{name} – upuszczone przedmioty: {items}"
       },
       "sheatheHeldItemsAfterEncounter": {
-        "hint": "Postacie automatycznie chowają broń po zakończeniu walki.",
-        "name": "Postacie automatycznie chowają broń po zakończeniu walki.",
-        "message": "{name} schował: {items}"
+        "hint": "Po zakończeniu starcia postacie automatycznie chowają trzymaną broń. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "Po zakończeniu starcia postacie automatycznie chowają trzymaną broń.",
+        "message": "{name} – schowano: {items}"
       },
       "sheatheHeldItemsAfterEncounterTypes": {
-        "hint": "Rozdzielona przecinkami lista typów przedmiotów, które należy schować po napotkaniu (np. 'armor,backpack,book,consumable,equipment,shield,treasure,weapon')",
-        "name": "... ale tylko dla tych typów przedmiotów"
+        "hint": "Oddzielone przecinkami typy przedmiotów chowanych po starciu (np. „armor,backpack,book,consumable,equipment,shield,treasure,weapon”)",
+        "name": "... ale tylko dla tych rodzajów przedmiotów"
       },
       "autoExpandDamageRolls": {
-        "collapsedAll": "Wszystkie rzuty na obrażenia zwinięte (domyślne Foundry).",
-        "expandedAll": "Wszystkie rzuty na obrażenia rozszerzają się.",
-        "expandedNew": "Nowe rzuty obrażeń rozszerzają się (tak jak trzy ostatnie rzuty obrażeń)",
-        "expandedNewest": "Nowe rzuty na obrażenia rozszerzają się (tak jak ostatni rzut na obrażenia)",
-        "hint": "Ustawienie klienta do automatycznego rozwijania rzutów obrażeń (domyślnie wszystkie rzuty obrażeń są zwinięte). Kliknij rzut kością, aby rozwinąć/zwinąć.",
-        "name": "Automatycznie rozszerzaj rzuty na obrażenia."
+        "collapsedAll": "Zwijaj wszystkie rzuty na obrażenia (domyślne ustawienie Foundry).",
+        "expandedAll": "Rozwijaj wszystkie rzuty na obrażenia.",
+        "expandedNew": "Rozwijaj nowe rzuty na obrażenia (po odświeżeniu także trzy ostatnie rzuty).",
+        "expandedNewest": "Rozwijaj nowe rzuty na obrażenia (po odświeżeniu także ostatni rzut).",
+        "hint": "Automatycznie rozwijaj rzuty na obrażenia u siebie. Domyślnie Foundry zwija wszystkie takie rzuty. Kliknij rzut, aby go rozwinąć lub zwinąć.",
+        "name": "Automatycznie rozwijaj rzuty na obrażenia."
       },
       "autoGainDyingAtZeroHP": {
         "addOne": "Dodaj jeden",
-        "addOneForCharacters": "Dodaj jeden, dla postaci + chowańców",
-        "addWoundedLevel": "Dodaj +1 poziomu Ranny, dla wszystkich",
-        "addWoundedLevelForCharacters": "Dodaj +1 poziomu Ranny dla postaci + chowańców",
-        "deliberateDeathMessage": "{name} może <b>przed uzyskaniem Umierania</b> w wyniku ataku lub zdolności innej istoty, jeśli ta istota znajduje się w zasięgu walki wręcz, wykonać Atak w walce wręcz przeciwko wywołującej go istocie.<br>Usuń efekt \"Użyto Przemyślanej Śmierci\", jeśli faktycznie nie można go użyć.",
-        "hint": "Ustaw automatycznie zwiększenie poziomu Umierania przy 0 PW.",
-        "name": "Automatycznie zwiększenie poziomu Umierania przy 0 PW.",
+        "addOneForCharacters": "Dodaj jeden postaciom i chowańcom",
+        "addWoundedLevel": "Dodaj wszystkim 1 + wartość stanu „Ranny”",
+        "addWoundedLevelForCharacters": "Dodaj postaciom i chowańcom 1 + wartość stanu „Ranny”",
+        "deliberateDeathMessage": "{name} może <b>przed otrzymaniem stanu „Umierający”</b> wskutek ataku lub zdolności innej istoty wykonać przeciwko niej atak wręcz, jeśli jest ona w zasięgu.<br>Jeśli nie można użyć tej zdolności, usuń efekt „Użyto zdolności «Przemyślana Śmierć»”.",
+        "hint": "Automatycznie zwiększa wartość stanu „Umierający” przy 0 HP. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "Automatycznie zwiększaj wartość stanu „Umierający” przy 0 HP.",
         "no": "Nie",
-        "orcFerocityMessage": "{name} właśnie użył @UUID[Compendium.pf2e.feats-srd.PlhPpdwIV0rIAJ8K] i może teraz użyć darmowej akcji: @UUID[Compendium.pf2e.actionspf2e.FkfWKq9jhhPzKAbb]"
+        "orcFerocityMessage": "{name} korzysta właśnie z @UUID[Compendium.pf2e.feats-srd.PlhPpdwIV0rIAJ8K] i może teraz wykonać akcję darmową @UUID[Compendium.pf2e.actionspf2e.FkfWKq9jhhPzKAbb]"
       },
       "autoGainDyingAtZeroHPIfCriticallyHitOneMore": {
         "no": "Nie",
-        "add": "Dodaj umieranie",
-        "addForCharacters": "Dodaj umieranie dla postaci + chowańców",
-        "hint": "Jeśli zostanie trafiony krytycznie celnym atakiem zadającym obrażenia przez wrogą postać, dodaje jeden poziom Umierania więcej. Używa ustawień „Ranny” z menu rozwijanego powyżej. Wymaga włączenia powyższego ustawienia.",
-        "name": "... i dodać jeszcze jeden do Umierania w przypadku krytycznych obrażeń zadanych przez wroga."
+        "add": "Zwiększ wartość stanu „Umierający”",
+        "addForCharacters": "Zwiększ wartość stanu „Umierający” u postaci i chowańców",
+        "hint": "Jeśli skierowany przeciwko celowi atak wroga trafi krytycznie i zada obrażenia, zwiększ wartość stanu „Umierający” o dodatkowy poziom. Obowiązują ustawienia stanu „Ranny” z listy powyżej. Wymaga włączenia powyższej opcji.",
+        "name": "... i zwiększ wartość stanu „Umierający” o dodatkowy poziom po krytycznym trafieniu wroga zadającym obrażenia."
       },
       "autoGainDyingIfTakingDamageWhenAlreadyDying": {
         "no": "Nie",
-        "add": "Dodaj umieranie",
-        "addForCharacters": "Dodaj umieranie dla postaci + chowańców",
-        "hint": "W przypadku otrzymania obrażeń podczas Umierania, dodaje jeszcze jedno Umieranie (lub ewentualnie dwa, jeśli włączono dodatkowe Umieranie przy trafieniu krytycznym). Używa ustawień „Ranny” z menu rozwijanego powyżej. Wymaga włączenia powyższego ustawienia.",
-        "name": "... i dodać dodatkowy poziom lub poziomy Umierania, jeśli otrzymujesz obrażenia podczas Umierania."
+        "add": "Zwiększ wartość stanu „Umierający”",
+        "addForCharacters": "Zwiększ wartość stanu „Umierający” u postaci i chowańców",
+        "hint": "Gdy umierająca istota otrzyma obrażenia, zwiększ wartość stanu „Umierający” o 1 (lub o 2, jeśli włączono dodatkowy poziom przy trafieniu krytycznym). Obowiązują ustawienia stanu „Ranny” z listy powyżej. Wymaga włączenia powyższej opcji.",
+        "name": "... i zwiększ wartość stanu „Umierający”, gdy umierająca istota otrzyma obrażenia."
       },
       "nonLethalIsNotLethal": {
-        "no": "Obrażenia nieśmiercionośne to po prostu obrażenia",
-        "unconscious": "Nieśmiercionośne obrażenia nie zabijają",
-        "unconsciousForCharacters": "Zabójstwa atakami nieśmiercionośnymi nie zabijają postaci + chowańców",
-        "hint": "Jeśli ostatnie otrzymane obrażenia są nieśmiercionośne, gracz nie umiera. Zamiast tego gracz traci przytomność i ma 0 PW. Wymaga włączenia powyższego ustawienia.",
+        "no": "Traktuj obrażenia nieśmiercionośne jak zwykłe obrażenia",
+        "unconscious": "Obrażenia nieśmiercionośne nie zabijają",
+        "unconsciousForCharacters": "Obrażenia nieśmiercionośne nie zabijają postaci ani chowańców",
+        "hint": "Jeśli ostatnie otrzymane obrażenia są nieśmiercionośne, tracisz przytomność przy 0 HP bez otrzymania stanu „Umierający”. Wymaga włączenia powyższej opcji.",
         "name": "... w zależności od tego, czy ostatnie obrażenia były nieśmiercionośne."
       },
       "autoKillIfMassiveDamage": {
         "yes": "Tak, dla wszystkich",
-        "yesForCharacters": "Tak, dla postaci + chowańców",
-        "yesForNpcs": "Tak, dla npc",
-        "hint": "(Przestarzałe) Ustawienie automatycznego zabijania po otrzymaniu Ogromnych Obrażeń.",
-        "name": "... ale automatycznie zabija po otrzymaniu Ogromnych Obrażeń. (Przestarzałe)",
+        "yesForCharacters": "Tak, dla postaci i chowańców",
+        "yesForNpcs": "Tak, dla bohaterów niezależnych",
+        "hint": "(Przestarzałe) Automatyczna śmierć po otrzymaniu ogromnych obrażeń.",
+        "name": "... ale automatycznie uśmierć cel po otrzymaniu ogromnych obrażeń. (Przestarzałe)",
         "no": "Nie"
       },
       "autoKillIfDamageHasDeathTrait": {
         "yes": "Tak, dla wszystkich",
-        "yesForCharacters": "Tak, dla postaci + chowańców",
-        "yesForNpcs": "Tak, dla npc",
-        "hint": "(Przestarzałe) Ustawienie automatycznego zabijania po otrzymaniu wystarczających obrażeń od źródła z cechą Śmierć.",
-        "name": "... ale automatycznie zabija po otrzymaniu wystarczających obrażeń od efektu Śmierci. (Przestarzałe)",
+        "yesForCharacters": "Tak, dla postaci i chowańców",
+        "yesForNpcs": "Tak, dla bohaterów niezależnych",
+        "hint": "(Przestarzałe) Automatyczna śmierć po otrzymaniu wystarczających obrażeń ze źródła z cechą „Śmierć”.",
+        "name": "... ale automatycznie uśmierć cel, gdy otrzyma wystarczające obrażenia od efektu śmierci. (Przestarzałe)",
         "no": "Nie"
       },
       "autoGainDyingIgnoresTargeting": {
-        "name": "... niezależnie od tego, czy obrażenia zostały wycelowane w wybrany token.",
-        "hint": "Włącz, aby zastosować powyższe ustawienia niezależnie od tego, czy cel pasuje do wybranego tokena. (Najbardziej przydatne, jeśli nie używasz celowania/automatyzacji)"
+        "name": "... niezależnie od tego, czy zaznaczony token był celem ataku zadającego obrażenia.",
+        "hint": "Stosuj powyższe ustawienia niezależnie od tego, czy zaznaczony token jest celem. (Przydatne zwłaszcza w grach bez wskazywania celów lub automatyzacji)"
       },
       "automationClientSettings": {
-        "hint": "Włącz i skonfiguruj lokalne ustawienia automatyzacji, tj. ustawienia, które mają wpływ tylko na Twojego klienta.",
-        "label": "Zarządzaj ustawieniami automatyzacji klienta",
-        "name": "Ustawienia automatyzacji klienta"
+        "hint": "Włącz i skonfiguruj automatyzację, która działa tylko u Ciebie.",
+        "label": "Zarządzaj lokalnymi ustawieniami automatyzacji",
+        "name": "Lokalne ustawienia automatyzacji"
       },
       "automationWorldSettings": {
-        "hint": "Włączanie i konfigurowanie automatyzacji dla MG",
+        "hint": "Włącz i skonfiguruj automatyzację dla MG",
         "label": "Zarządzaj ustawieniami automatyzacji świata",
         "name": "Ustawienia automatyzacji świata"
       },
       "autoReduceStunned": {
-        "hint": "Ustawienie klienta, aby automatycznie redukować Ogłuszenie przy rozpoczęciu tury.",
-        "name": "Automatyczna redukcja Ogłuszenia przy starcie tury"
+        "hint": "Ustawienie lokalne, które automatycznie zmniejsza wartość ogłuszenia na początku tury.",
+        "name": "Automatycznie zmniejszaj ogłuszenie na początku tury"
       },
       "autoRemoveDyingAtGreaterThanZeroHP": {
-        "hint": "Ustawienie automatycznie usuwające Umieranie po wyleczeniu powyżej 0 PW.",
-        "name": "Automatycznie usuwa Umieranie po uzdrowieniu powyżej 0 PW.",
+        "hint": "Automatycznie usuwa stan „Umierający”, gdy leczenie podniesie liczbę HP powyżej zera.",
+        "name": "Usuń stan „Umierający” po wyleczeniu powyżej 0 HP.",
         "no": "Nie",
-        "removeDying": "Usuń stan Umierania dla wszystkich",
-        "removeDyingForCharacters": "Usunięcie stanu Umierania dla postaci + chowańców"
+        "removeDying": "Usuń stan „Umierający” u wszystkich",
+        "removeDyingForCharacters": "Usuń stan „Umierający” u postaci i chowańców"
       },
       "autoRemoveUnconsciousAtGreaterThanZeroHP": {
-        "hint": "Ustawienie automatycznego usuwania nieprzytomności w przypadku wyleczenia do ponad 0 PW.",
-        "name": "Automatycznie usuwa nieprzytomność, jeśli zostanie wyleczona do poziomu wyższego niż 0 PW."
+        "hint": "Automatycznie usuwa stan „Nieprzytomny”, gdy leczenie podniesie liczbę HP powyżej zera.",
+        "name": "Usuń stan „Nieprzytomny” po wyleczeniu powyżej 0 HP."
       },
       "autoRollDamageAllow": {
         "all": "Wszyscy",
         "gm": "MG",
-        "hint": "Wybierz, kto może ustawić opcję automatycznego naliczania obrażeń przy trafieniu. Zapisz ustawienia, aby wyświetlić/ukryć dodatkowe opcje w menu ustawień automatyzacji klienta.",
-        "name": "Kto może ustawić opcję automatycznego naliczania obrażeń przy trafieniu.",
+        "hint": "Wybierz, kto może włączyć automatyczne rzuty na obrażenia po trafieniu. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "Kto może włączyć automatyczne rzuty na obrażenia po trafieniu.",
         "none": "Brak",
-        "players": "Gracze"
+        "players": "Osoby grające"
       },
       "autoRollDamageForSpellAttack": {
-        "hint": "Ustawienie klienta do automatycznego rzucania obrażeń dla trafionych ataków zaklęć. Należy pamiętać, że trafienia krytyczne zawsze zadają normalne obrażenia.",
-        "name": "Automatyczne rzucanie obrażeń za trafione ataki zaklęciami."
+        "hint": "Ustawienie lokalne, które automatycznie wykonuje rzut na obrażenia po trafieniu zaklęciem. Nawet przy trafieniu krytycznym wykonywany jest zwykły rzut na obrażenia.",
+        "name": "Automatycznie rzucaj na obrażenia po trafieniu zaklęciem."
       },
       "autoRollDamageForSpellWhenNotAnAttack": {
-        "hint": "Ustawienie klienta, które powoduje automatyczne rzucanie normalnych obrażeń dla zaklęć *nieatakujących* podczas ich rzucania. Jeśli komunikat zawiera wyniki rzutu obronnego, zostanie on automatycznie rzucony, jeśli zakończy się porażką, a w przypadku podstawowego rzutu obronnego – jeśli zakończy się sukcesem. W przypadku ataków zostanie on automatycznie rzucony, jeśli zakończy się sukcesem. Jeśli jest to zarówno zaklęcie atakujące, jak i rzucające rzut obronny, nie zostanie ono automatycznie rzucone (np. Dezintegracja).",
-        "name": "Obrażenia zadawane automatycznie przy rzucaniu zaklęć, które nie są atakami.",
+        "hint": "Automatycznie wykonuj u siebie zwykły rzut na obrażenia po rzuceniu zaklęcia *niebędącego atakiem*. Jeśli wiadomość zawiera wyniki rzutów obronnych, rzut na obrażenia nastąpi przy porażce, a w przypadku podstawowego rzutu obronnego także przy sukcesie. Przy ataku nastąpi po trafieniu. Automatyzacja nie działa dla zaklęć wymagających zarówno ataku, jak i rzutu obronnego (np. Dezintegracji).",
+        "name": "Automatycznie rzucaj na obrażenia zaklęć niebędących atakami.",
         "no": "Nie",
         "anySpell": "Dla każdego zaklęcia niebędącego atakiem",
-        "saveSpell": "Dla zaklęcia wymagającego rzutu obronnego, niebędącego atakiem",
-        "nonSaveSpell": "Dla zaklęcia niewymagającego rzutu obronnego, niebędącego atakiem"
+        "saveSpell": "Dla zaklęć z rzutem obronnym, ale bez ataku",
+        "nonSaveSpell": "Dla zaklęć bez ataku i rzutu obronnego"
       },
       "autoRollDamageForStrike": {
-        "hint": "Ustawienie klienta do automatycznego naliczania obrażeń dla ataków. Należy pamiętać, że trafienia krytyczne zadają obrażenia krytyczne.",
-        "name": "Automatyczne rzucanie obrażeń za trafione ataki.",
+        "hint": "Ustawienie lokalne, które automatycznie wykonuje rzut na obrażenia po trafieniu. Przy trafieniu krytycznym wykonywany jest rzut na obrażenia krytyczne.",
+        "name": "Automatycznie rzucaj na obrażenia po trafieniu atakiem.",
         "strike": "Atak"
       },
       "autoRollDamageNotifyOnSpellCardNotFound": {
-        "hint": "Ustawienie klienta informujące o rzuceniu ataku zaklęciem, dla którego nie znaleziono karty zaklęcia do rzucenia obrażeń.",
-        "name": "Powiadamia, gdy rzucono atak zaklęciem i nie znaleziono żadnej karty zaklęcia."
+        "hint": "Powiadom mnie, jeśli po rzucie na atak zaklęciem nie znaleziono karty zaklęcia potrzebnej do rzutu na obrażenia.",
+        "name": "Powiadamiaj o braku karty zaklęcia po rzucie na atak zaklęciem."
       },
       "handleDyingRecoveryRollAllow": {
         "all": "Wszyscy",
         "gm": "MG",
-        "hint": "Wybierz, kto może ustawić opcję automatycznej obsługi rzutów stabilizacji umierających postaci po kliknięciu przez właściciela przycisku rzutu na karcie postaci. Zapisz ustawienia, aby wyświetlić/ukryć dodatkowe opcje w menu ustawień automatyzacji klienta.",
-        "name": "Kto może ustawić opcję automatycznej obsługi rzutów stabilizacji umierających postaci po kliknięciu przez właściciela przycisku rzutu na karcie postaci.",
+        "hint": "Wybierz, kto może włączyć automatyczne rozpatrywanie wyniku rzutu na stabilizację, gdy właściciel kliknie przycisk na karcie postaci. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "Kto może włączyć automatyczne rozpatrywanie wyniku rzutu po kliknięciu przycisku stabilizacji.",
         "none": "Brak",
-        "players": "Gracze"
+        "players": "Osoby grające"
       },
       "handleDyingRecoveryRoll": {
-        "hint": "Ustawienie klienta, aby automatycznie obsługiwać rzuty na stabilizację po kliknięciu przycisku rzutu na stabilizację.",
-        "name": "Automatycznie obsługuje rzut na stabilizację po kliknięciu przycisku rzutu na stabilizację.",
-        "handled": "Rzut na umieranie {roll} {outcome} wykonany automatycznie. {defeated}.",
-        "defeated": "{name} został pokonany"
+        "hint": "Ustawienie lokalne, które automatycznie rozpatruje wynik rzutu na stabilizację po kliknięciu odpowiedniego przycisku.",
+        "name": "Automatycznie rozpatruj wynik rzutu po kliknięciu przycisku stabilizacji.",
+        "handled": "Automatycznie rozpatrzono rzut na stabilizację: {roll} {outcome}. {defeated}.",
+        "defeated": "Pokonano postać {name}"
       },
       "playerFeatsPrerequisiteHint": {
-        "hint": "Ustawienie klienta dodające gwiazdkę do nazwy atutów z ustawionym warunkiem wstępnym.",
-        "name": "Dodaj gwiazdkę do nazwy atutów z warunkiem wstępnym."
+        "hint": "Ustawienie lokalne, które dodaje gwiazdkę przy nazwach atutów mających wymagania wstępne.",
+        "name": "Oznacz gwiazdką atuty mające wymagania wstępne."
       },
       "playerCraftingRarityColour": {
-        "hint": "Ustawienie klienta umożliwiające wyświetlanie nazw formuł w kolorze rzadkości na kartach aktorów.",
-        "name": "Wyświetlaj nazwy formuł w kolorze rzadkości na kartach postaci."
+        "hint": "Ustawienie lokalne, które wyróżnia nazwy formuł na kartach aktorów kolorami odpowiadającymi ich rzadkości.",
+        "name": "Koloruj nazwy formuł na kartach aktorów według rzadkości."
       },
       "playerFeatsRarityColour": {
-        "hint": "Ustawienie klienta, aby nazwy atutów były wyświetlane w kolorze rzadkości na kartach postaci.",
-        "name": "Pokazuj nazwy atutów w kolorze rzadkości na kartach postaci."
+        "hint": "Ustawienie lokalne, które wyróżnia nazwy atutów na kartach aktorów kolorami odpowiadającymi ich rzadkości.",
+        "name": "Koloruj nazwy atutów na kartach aktorów według rzadkości."
       },
       "playerSpellsRarityColour": {
-        "hint": "Ustawienie klienta, aby nazwy zaklęć były wyświetlane w kolorze rzadkości na kartach postaci.",
-        "name": "Pokaż nazwy zaklęć w kolorze rzadkości na kartach postaci."
+        "hint": "Ustawienie lokalne, które wyróżnia nazwy zaklęć na kartach aktorów kolorami odpowiadającymi ich rzadkości.",
+        "name": "Koloruj nazwy zaklęć na kartach aktorów według rzadkości."
       },
       "playerSpellsChangeSendToChat": {
-        "hint": "Ustawienie globalne, dzięki któremu wysłanie zaklęcia na czat powoduje wysłanie linku do przedmiotu zaklęcia zamiast pełnego zaklęcia.",
-        "name": "Aby wysyłanie zaklęcia na czat powodowało wysłanie linku do elementu zaklęcia, a nie pełnego zaklęcia.",
+        "hint": "Ustawienie świata, które zastępuje pełny opis zaklęcia wysyłanego na czat odnośnikiem do jego karty.",
+        "name": "Wysyłaj na czat odnośnik do karty zaklęcia zamiast pełnego opisu.",
         "text": "Zaklęcie zostało wysłane na czat: "
       },
       "castPrivateSpell": {
-        "hint": "Zaznacz, aby kliknięcie z wciśniętym klawiszem Ctrl na zaklęciu rzucało je jako szept dla rzucającego zaklęcie i MG.",
-        "name": "Kliknij z wciśniętym klawiszem Ctrl, aby rzucać prywatnie.",
+        "hint": "Włącz tę opcję, aby kliknięcie „Rzuć” z wciśniętym klawiszem Ctrl wysyłało zaklęcie szeptem tylko do rzucającego i MG. Po włączeniu pojawią się dodatkowe ustawienia.",
+        "name": "Ctrl + kliknięcie „Rzuć” pozwala rzucić zaklęcie prywatnie.",
         "aSpell": "Zaklęcie"
       },
       "castPrivateSpellAutoRevealIfKnown": {
         "hint": "Zaznacz, aby automatycznie ujawnić prywatnie rzucone zaklęcie, jeśli któryś z członków drużyny je zna.",
-        "name": "... ale automatycznie ujawnia zaklęcie, jeśli jest ono znane drużynie."
+        "name": "... ale automatycznie ujawniaj zaklęcia znane drużynie."
       },
       "castPrivateSpellAutoRevealOverrideGMRollMode": {
-        "hint": "Zastąp wybrany przez MG tryb rzutu na publiczny. Jeśli opcja jest wyłączona, zostanie użyty tryb rzutu wybrany przez MG (publiczny/rzut do mg/ukryty/dla siebie).",
+        "hint": "Wymuś publiczny tryb rzutu. Po wyłączeniu tej opcji obowiązuje tryb wybrany przez MG (publiczny, do MG, w ciemno lub do siebie).",
         "name": "... i zawsze automatycznie ujawniaj zaklęcia jako wiadomość publiczną."
       },
       "castPrivateSpellAutoRevealPartyMembersThatKnowSpell": {
-        "hint": "Zaznacz, aby w przypadku zaklęć ujawnianych automatycznie na karcie czatu wyświetlani byli członkowie drużyny znający dane zaklęcie",
+        "hint": "Na karcie automatycznie ujawnionego zaklęcia na czacie pokaż członków drużyny, którzy je znają",
         "name": "... i wymień członków drużyny, którzy znają automatycznie ujawnione zaklęcie"
       },
       "castPrivateSpellHideName": {
-        "hint": "Zaznacz, aby ukryć nazwę prywatnie rzuconego zaklęcia w rzucie na obrażenia zamiast ukrywać rzut na obrażenia.",
-        "name": "... i ukryć nazwę prywatnie rzuconego zaklęcia w rzucie na obrażenia."
+        "hint": "W rzucie na obrażenia ukryj tylko nazwę zaklęcia rzuconego prywatnie. Sam rzut pozostanie widoczny.",
+        "name": "... i ukrywaj w rzucie na obrażenia nazwę zaklęcia rzuconego prywatnie."
       },
       "castPrivateSpellAlwaysFor": {
-        "hint": "Zaznacz, aby zawsze rzucać prywatnie dla... (Przytrzymaj Ctrl, aby *nie* rzucać prywatnie)",
-        "name": "... ale zawsze rzucać prywatnie:",
+        "hint": "Wybierz, kto ma zawsze rzucać zaklęcia prywatnie... (Przytrzymaj Ctrl, aby *nie* rzucać prywatnie.)",
+        "name": "... ale zawsze rzucaj prywatnie dla:",
         "none": "Brak",
-        "nonAllies": "Osoby niebędące sojusznikami",
-        "nonPartymembers": "Osoby niebędące członkami drużyny",
-        "npcs": "Bohaterowie Niezależni"
+        "nonAllies": "Istoty spoza grona sojuszników",
+        "nonPartymembers": "Istoty spoza drużyny",
+        "npcs": "Bohaterowie niezależni"
       },
       "castPrivateSpellWithPublicMessage": {
         "cantrip": "Sztuczka",
-        "firstPart": "Postać {tokenName} rzuciła zaklęcie <span data-visibility=\"gm\">@UUID[{spellUUID}]</span> z tradycji <strong>{traditionString}</strong>",
-        "hint": "W przypadku rzucania zaklęć prywatnie, ustawienie to wysyła również publiczną wiadomość o rzuceniu zaklęcia, chyba że podczas rzucania zaklęcia przytrzymasz klawisze SHIFT i CTRL.",
-        "name": "Publikuje wiadomość o rzuceniu zaklęcia.",
+        "firstPart": "{tokenName} – rzucono: {type} z tradycji <strong>{traditionString}</strong>. <p data-visibility=\"gm\"> (@UUID[{spellUUID}]) </p>",
+        "hint": "Przy prywatnym rzucaniu zaklęć wysyłaj też publiczną wiadomość o rzuceniu zaklęcia, chyba że jednocześnie przytrzymasz Shift i Ctrl. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "Informuj publicznie o rzuceniu zaklęcia.",
         "basic": "Podstawowy",
-        "noButtonSavePart": "<br><b>{basic} {dataSave} rzut obronny</b>",
-        "savePart": "<br>Rzut obronny dla nieznanego zaklęcia to: @Check[type:{dataSave}|dc:{dataDC}|traits:{traits}{basic}}]",
-        "secondPartNoRk": ".<br>Możesz spróbować użyć jednej z akcji @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r] aby je rozpoznać. Możesz też w swojej turze wydać akcję, aby spróbować go zidentyfikować (o szczegóły zapytaj swojego MG).",
-        "secondPartRK": ".<br>Możesz spróbować użyć jednej z akcji @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r] aby go rozpoznać. Możesz też, w swojej turze, wydać akcję, aby spróbować go zidentyfikować za pomocą testu @Check[type:{skill}|dc:{dcRK}|traits:secret,action:recall-knowledge] @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] (lub 10 minut z @Check[type:{skill}|dc:{dcRK}|traits:secret,action:identify-magic] @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G])",
+        "noButtonSavePart": "<br><b>{basic} rzut obronny: {dataSave}</b>",
+        "savePart": "<br>Rzut obronny przeciw nieznanemu zaklęciu: @Check[type:{dataSave}|dc:{dataDC}|traits:{traits}{basic}}]",
+        "secondPartNoRk": ".<br>Aby rozpoznać zaklęcie, spróbuj użyć @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r]. Możesz też w swojej turze poświęcić akcję na próbę identyfikacji zaklęcia (o szczegóły zapytaj mistrza gry).",
+        "secondPartRK": ".<br>Aby rozpoznać zaklęcie, spróbuj użyć @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r]. Możesz też w swojej turze poświęcić jedną akcję na próbę identyfikacji zaklęcia za pomocą @Check[type:{skill}|dc:{dcRK}|traits:secret,action:recall-knowledge] @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] (lub 10 minut na @Check[type:{skill}|dc:{dcRK}|traits:secret,action:identify-magic] @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G])",
         "spell": "Zaklęcie",
-        "they": "Oni",
-        "knownBy": "<div><p><b>Znany przez: </b>{spellHavers}</p></div><hr class=\"item-block-divider\">"
+        "they": "Ktoś",
+        "knownBy": "<div><p><b>Zaklęcie znają: </b>{spellHavers}</p></div><hr class=\"item-block-divider\">"
       },
       "castPrivateSpellWithPublicMessageShowToGM": {
-        "hint": "Pokaż również publiczną wiadomość do MG.",
-        "name": "... i pokazać publiczną wiadomość również dla MG."
+        "hint": "Pokaż wiadomość publiczną również mistrzowi gry.",
+        "name": "... i pokazuj wiadomość publiczną również mistrzowi gry."
       },
       "castPrivateSpellWithPublicMessageShowTraits": {
-        "hint": "Pokaż cechy zaklęcia w wiadomości publicznej.",
-        "name": "... i pokazać cechy zaklęcia w wiadomości publicznej.",
-        "traitPart": " z tymi cechami: <strong>{traits}</strong>"
+        "hint": "Pokazuj cechy zaklęcia w wiadomości publicznej. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "... i pokazuj cechy zaklęcia w wiadomości publicznej.",
+        "traitPart": " o cechach: <strong>{traits}</strong>"
       },
       "castPrivateSpellWithPublicMessageTraitsBlocklist": {
-        "hint": "Rozdzielona przecinkami lista cech, które mają zostać wykluczone z wiadomości publicznej (np. 'mental, illusion')",
+        "hint": "Lista cech do pominięcia w wiadomości publicznej, oddzielonych przecinkami (np. „mental, illusion”)",
         "name": "... ale wyklucz te cechy z publicznej wiadomości"
       },
       "customPauseImage": {
-        "hint": "Niestandardowy obraz używany jako obraz pauzy. Pozostaw puste, aby użyć domyślnej ikony zegara.",
-        "name": "Niestandardowy obraz używany jako obraz pauzy."
+        "hint": "Obraz wyświetlany podczas pauzy. Pozostaw to pole puste, aby użyć domyślnej ikony mechanizmu zegarowego.",
+        "name": "Własny obraz na ekranie pauzy."
       },
       "customPauseText": {
-        "hint": "Niestandardowy tekst używany jako tekst pauzy. Pozostaw pusty, aby użyć domyślnego \"Gra wstrzymana\".",
-        "name": "Niestandardowy tekst używany jako tekst pauzy."
+        "hint": "Tekst wyświetlany podczas pauzy. Pozostaw to pole puste, aby użyć domyślnego napisu „Gra wstrzymana”.",
+        "name": "Własny tekst na ekranie pauzy."
       },
       "decreaseFrightenedConditionEachTurn": {
-        "hint": "Ustawienie klienta automatycznie zmniejszające stan przerażenia co turę dla postaci, NPC i chowańców.",
-        "name": "Automatycznie zmniejsza stan przerażenia co turę."
+        "hint": "Ustawienie lokalne, które co turę zmniejsza wartość przerażenia u postaci graczy, bohaterów niezależnych i chowańców.",
+        "name": "Automatycznie zmniejszaj przerażenie co turę."
       },
       "enableAutomaticMove": {
-        "hint": "Wybierz, aby umożliwić ustawienie inicjatywy walczącego poza własną turą tuż przed bieżącym walczącym, zazwyczaj dlatego, że bieżący walczący zabił wybranego uczestnika. Ze względu na zaokrąglanie kilku uczestników może mieć taką samą inicjatywę na liście.",
-        "name": "Ustawia inicjatywę tuż przed aktualnym walczącym.",
+        "hint": "Pozwala przesunąć uczestnika walki poza jego turą tuż przed aktualnie działającą postać w kolejności inicjatywy. Zwykle dzieje się tak, gdy ta postać zabije wybranego uczestnika. Po zaokrągleniu kilka osób może mieć na liście taką samą inicjatywę.",
+        "name": "Przesuń w kolejności inicjatywy tuż przed aktywnego uczestnika walki.",
         "noAutomation": "Nigdy",
-        "reaching0HP": "Gdy postać lub npc osiągnie 0 PW.",
-        "reaching0HPCharactersOnly": "Gdy postać walcząca osiągnie 0 PW."
+        "reaching0HP": "Gdy postać gracza lub bohater niezależny spadnie do 0 HP.",
+        "reaching0HPCharactersOnly": "Gdy postać gracza spadnie do 0 HP."
       },
       "giveUnconsciousIfDyingRemovedAt0HP": {
-        "hint": "Ustawienie automatycznej utraty przytomności w przypadku usunięcia stanu Umierania przy 0 PW.",
-        "name": "Automatycznie ustawia stan Nieprzytomny w przypadku usunięcia stanu Śmierci przy 0 PW.",
+        "hint": "Automatycznie nadaje stan „Nieprzytomny” po usunięciu stanu „Umierający” przy 0 HP.",
+        "name": "Nadaj stan „Nieprzytomny” po usunięciu stanu „Umierający” przy 0 HP.",
         "no": "Nie"
       },
       "giveWoundedWhenDyingRemoved": {
-        "hint": "Ustawienie automatycznego zwiększenia stanu Ranny po usunięciu stanu Umierający.",
-        "name": "Automatycznie ustawia stan Ranny po usunięciu Umierania.",
-        "numbToDeathMessage": "{name} właśnie wyzwolił @UUID[Compendium.pf2e.feats-srd.gfMP2aMs3YGONVeB]. Zastosuj leczenie ręcznie."
+        "hint": "Automatycznie nadaje stan „Ranny” po usunięciu stanu „Umierający”.",
+        "name": "Nadaj stan „Ranny” po usunięciu stanu „Umierający”.",
+        "numbToDeathMessage": "{name} – aktywowano @UUID[Compendium.pf2e.feats-srd.gfMP2aMs3YGONVeB]. Zastosuj leczenie ręcznie."
       },
       "heroPointHandler": {
         "add": "Dodaj",
-        "addedFor": "Dodano 1 Punkt Bohaterstwa dla {name}",
-        "addedToForAll": "Dodano wszystkim {heroPoints} Punkty Bohaterstwa",
-        "addOne": "<b>Sekcja 2</b> - Dodaje punkt bohaterstwa wybranemu członkowi drużyny<br>(domyślnie losowej postaci po upływie czasu).",
+        "addedFor": "{name} – przyznano 1 punkt bohaterstwa",
+        "addedToForAll": "Liczba punktów bohaterstwa przyznanych każdej postaci: {heroPoints}",
+        "addOne": "<b>Sekcja 2</b> – Przyznaj punkt bohaterstwa wybranemu członkowi drużyny<br>(po upływie czasu domyślnie otrzyma go losowa postać)",
         "all": "Wszyscy",
         "defaultTimeoutMinutes": 60,
-        "doWhat": "<b>Sekcja 1</b> - Co zrobić z punktami bohaterstwa <em>wszystkich</em> członków drużyny?",
-        "hint": "Opcja obsługi Punktów Bohatera z opcjonalnym powiązaniem klawiszy, aby otworzyć okno dialogowe, które może zresetować lub dodać Punkty Bohatera dla wszystkich postaci, dodać jeden Punkt Bohatera do losowej (lub wybranej) postaci i, co najważniejsze, uruchomić licznik czasu, aby okno dialogowe pojawiło się ponownie po (domyślnie) 60 minutach.",
+        "doWhat": "<b>Sekcja 1</b> – Działanie na punktach bohaterstwa <em>wszystkich</em> członków drużyny",
+        "hint": "Włącz okno zarządzania punktami bohaterstwa. Możesz przypisać do niego skrót klawiszowy, resetować lub dodawać punkty wszystkim postaciom oraz przyznać jeden punkt wybranej lub losowej postaci. Możesz też uruchomić licznik, który ponownie otworzy okno po określonym czasie (domyślnie po 60 minutach).",
         "ignore": "Nic",
-        "instructions": "Pamiętaj, że podczas wyświetlania tego okna dialogowego licznik czasu jest wstrzymany. Zamknij to okno dialogowe, aby wznowić działanie licznika czasu.",
-        "minutesLeft": "minut pozostałych na bieżącym liczniku",
-        "name": "Włącz obsługę Punktów Bohatera.",
+        "instructions": "Gdy to okno jest otwarte, odliczanie jest wstrzymane. Zamknij okno, aby je wznowić.",
+        "minutesLeft": "min do końca odliczania",
+        "name": "Włącz zarządzanie punktami bohaterstwa.",
         "none": "Brak postaci",
-        "noRunningTimer": "Brak uruchomionego licznika",
-        "noTimerLabel": "Odrzuć i ZATRZYMAJ timer.",
-        "reasonLabel": "Powód przyznania Punktu Bohaterskiego (opcjonalnie)",
-        "reasonPlaceholder": "Świetne odgrywanie!, Kreatywne podejście!, itp.",
-        "resetTo": "Reset do",
-        "resetToForAll": "Zresetowano Punkty Bohaterstwa dla wszystkich do {heroPoints}",
-        "showAfter": "Pokaż okno dialogowe ponownie po tylu minutach",
-        "stopShortLabel": "Stop",
-        "startTimerLabel": "Prześlij zmiany i URUCHOM licznik czasu",
-        "submitShortLabel": "Prześlij",
-        "thisMany": "Tak wiele",
-        "timerStopped": "Licznik Punktów Bohaterstwa został zatrzymany.",
-        "timerValue": "Wartość licznika (zakres 0 - {maxMinutes})",
-        "title": "Punkty Bohaterstwa",
-        "willBeResetIn": "Obsługa Punktów Bohatera powraca za {remainingMinutes} minut ({time})."
+        "noRunningTimer": "Licznik jest wyłączony",
+        "noTimerLabel": "Odrzuć zmiany i ZATRZYMAJ licznik.",
+        "reasonLabel": "Powód przyznania punktu bohaterstwa (opcjonalnie)",
+        "reasonPlaceholder": "Świetne odgrywanie postaci, pomysłowość itp.",
+        "resetTo": "Przywróć wartość",
+        "resetToForAll": "Ustawiono liczbę punktów bohaterstwa każdej postaci na {heroPoints}",
+        "showAfter": "Liczba minut do ponownego otwarcia okna",
+        "stopShortLabel": "Zatrzymaj",
+        "startTimerLabel": "Zastosuj zmiany i URUCHOM licznik",
+        "submitShortLabel": "Zatwierdź",
+        "thisMany": "Liczba punktów",
+        "timerStopped": "Zatrzymano licznik punktów bohaterstwa.",
+        "timerValue": "Czas odliczania (od 0 do {maxMinutes} min)",
+        "title": "Zarządzanie punktami bohaterstwa",
+        "willBeResetIn": "Okno punktów bohaterstwa pojawi się ponownie za {remainingMinutes} min ({time})."
       },
       "heroPointHandlerDefaultTimeoutMinutes": {
-        "hint": "Ustaw domyślną (i maksymalną) liczbę minut do następnego otwarcia obsługi Punktów Bohaterstwa.",
-        "name": "... przez tyle minut, aż otworzy się okno dialogowe Obsługi Punktów Bohaterstwa."
+        "hint": "Ustaw domyślną i zarazem maksymalną liczbę minut do ponownego otwarcia okna punktów bohaterstwa.",
+        "name": "... z takim odstępem w minutach do ponownego otwarcia okna punktów bohaterstwa."
       },
       "heroPointHandlerKey": {
-        "hint": "Naciśnięcie klawisza otwiera okno dialogowe obsługi Punktów Bohatera, które umożliwia resetowanie i dodawanie Punktów Bohaterstwa z cogodzinnym przypomnieniem.",
-        "name": "Przycisk otwiera okno dialogowe obsługi Punktów Bohaterstwa."
+        "hint": "Skrót klawiszowy otwierający okno, w którym można resetować i przyznawać punkty bohaterstwa oraz ustawić cogodzinne przypomnienie.",
+        "name": "Skrót klawiszowy do okna punktów bohaterstwa."
       },
       "heropointHandlerNotification": {
-        "name": "... i wysłać powiadomienie o przyznaniu Punktów Bohaterstwa.",
-        "hint": "Zaznacz, aby automatycznie wysyłać powiadomienie, gdy osoba otrzyma Punkt Bohaterstwa."
+        "name": "... i wyświetlaj powiadomienie o przyznaniu punktu bohaterstwa.",
+        "hint": "Włącz automatyczne powiadomienia o przyznaniu punktu bohaterstwa za pomocą tego narzędzia."
       },
       "heropointHandlerNotificationChat": {
-        "name": "... jako czat lub komunikat informacyjny.",
-        "hint": "Zaznacz, aby obsługa Punktów Bohaterstwa powiadamiała jako czat, w przeciwnym razie będzie to tymczasowa wiadomość informacyjna."
+        "name": "... na czacie lub w komunikacie informacyjnym.",
+        "hint": "Zaznacz, aby wysyłać powiadomienia o punktach bohaterstwa na czacie. W przeciwnym razie pojawi się tymczasowy komunikat."
       },
       "heroPointHandlerStartTimerOnReady": {
-        "hint": "Zaznacz, aby automatycznie uruchomić licznik czasu obsługi Punktów Bohaterów, gdy gra będzie gotowa.",
-        "name": "... i automatycznie uruchomi Obsługę Punktów Bohaterstwa."
+        "hint": "Zaznacz, aby uruchamiać licznik punktów bohaterstwa automatycznie po wczytaniu gry.",
+        "name": "... i automatycznie uruchamiaj zarządzanie punktami bohaterstwa."
       },
       "heropointHandlerRandomization": {
-        "hint": "Sposób wybrania gracza, który otrzyma losowy punkt bohatera",
-        "name": "... sposób wybrania gracza, który otrzyma losowy punkt bohatera.",
+        "hint": "Sposób losowania gracza, który otrzyma punkt bohaterstwa",
+        "name": "... sposób losowania gracza, który otrzyma punkt bohaterstwa.",
         "none": "Nikt",
         "random": "Losowy członek drużyny",
         "randomPartymemberThatHasNotReceivedAHeropoint": "Członek drużyny, który jeszcze go nie otrzymał."
       },
       "housepatcher": {
-        "hint": "(NAPRAWDĘ EKSPERYMENTALNE) Wprowadź tablicę json, aby załatać kompendia systemowe. Dokumentacja znajduje się w housepatcher.md na githubie.",
-        "name": "(NAPRAWDĘ EKSPERYMENTALNE) Housepatcher (poprawki w zasadach domowych). Wymaga odświeżenia (f5) po zmianie.",
-        "notification": "Naprawiono {count} niezałatanych elementów w kompendiach systemowych.",
-        "error": "Zły plik JSON housepatchera został usunięty"
+        "hint": "(FUNKCJA WYJĄTKOWO EKSPERYMENTALNA) Wprowadź tablicę JSON ze zmianami w kompendiach systemowych. Dokumentację znajdziesz w pliku housepatcher.md na GitHubie.",
+        "name": "(FUNKCJA WYJĄTKOWO EKSPERYMENTALNA) Housepatcher wprowadza zasady domowe do kompendiów. Po zmianie odśwież stronę (F5).",
+        "notification": "Liczba wpisów w kompendiach systemowych, do których właśnie zastosowano zmiany: {count}.",
+        "error": "Usunięto nieprawidłowe dane JSON narzędzia Housepatcher"
       },
       "houseRulesSettings": {
-        "hint": "(Eksperymentalne) Włączanie i konfigurowanie różnych zasad domowych",
-        "label": "Zarządzaj ustawieniami Zasad Domowych",
+        "hint": "(Eksperymentalne) Włącz i skonfiguruj zasady domowe",
+        "label": "Zarządzaj ustawieniami zasad domowych",
         "name": "(Eksperymentalne) Ustawienia zasad domowych"
       },
       "heroPointRules": {
-        "hint": "Zasada punktów bohatera Keeleya, użycie najwyższego rzutu, ponowne rzuty bohaterskie lub, oczywiście, normalne użycie ostatniego rzutu.",
-        "name": "Zasady domowe dotyczące Punktów Bohaterstwa",
-        "no": "Normalne zasady (użyj ostatniego rzutu)",
-        "keeleysHeroPointRule": "Zasada Punktów Bohaterskich Keeleya (+10, jeśli ponowny rzut jest mniejszy niż 10).",
+        "hint": "Wybierz zasadę Keeleya, najwyższy wynik, bohaterskie przerzuty lub standardową zasadę ostatniego rzutu.",
+        "name": "Zasady domowe dotyczące punktów bohaterstwa",
+        "no": "Zasady standardowe (użyj ostatniego rzutu)",
+        "keeleysHeroPointRule": "Zasada punktów bohaterstwa Keeleya (+10, jeśli wynik przerzutu jest niższy niż 10).",
         "useHighestHeroPointRoll": "Użyj najwyższego wyniku.",
-        "heroicRerolls": "Ponowne rzuty bohaterskie (wynik poniżej 10 staje się 10).",
-        "bonusTagKeeleys": "Niższy przerzut +10",
-        "bonusTagUseHighestRoll": "Użyto najwyższego rzutu",
-        "bonusTagHeroicRerolls": "Niskie powtórne rzuty ustawione na 10"
+        "heroicRerolls": "Bohaterskie przerzuty (wynik poniżej 10 zmienia się na 10).",
+        "bonusTagKeeleys": "Niski wynik przerzutu +10",
+        "bonusTagUseHighestRoll": "Użyto najwyższego wyniku",
+        "bonusTagHeroicRerolls": "Podniesiono niski wynik przerzutu do 10"
       },
       "legacyVariantRuleAncestryParagon": {
-        "hint": "Wymaga włączenia ustawienia systemowego \"Atuty Kampanii\". Dodaje sekcję \"Atuty Kampanii\" dla Ancestry Paragon, ale *nie* automatycznie przenosi atutów z poprzedniej sekcji lub Bonusowych Atutów.",
-        "name": "Dodaje sloty na atuty Ancestry Paragon. Wymaga odświeżenia (f5) po zmianie.",
-        "title": "Atuty Ancestry Paragon"
+        "hint": "Wymaga włączenia ustawienia systemowego „Atuty kampanii”. Dodaje sekcję atutów kampanii dla wariantu Ancestry Paragon. Moduł *nie* przenosi automatycznie atutów z poprzedniej sekcji ani z sekcji atutów dodatkowych.",
+        "name": "Dodaje miejsca na atuty wariantu Ancestry Paragon. Po zmianie odśwież stronę (F5).",
+        "title": "Atuty wariantu Ancestry Paragon"
       },
       "legacyVariantRuleDualClass": {
-        "hint": "Wymaga włączenia ustawienia systemowego \"Atuty Kampanii\". Dodaje sekcję Atuty Kampanii dla Dual Class, ale *nie* automatycznie przenosi atutów z poprzedniej sekcji lub Bonusowych Atutów, musisz także użyć makra Dual Class, aby utworzyć klasę dla postaci.",
-        "name": "Dodaje miejsca na atuty Dual Class. Wymaga odświeżenia (f5) po zmianie.",
-        "title": "Atuty Dual Class"
+        "hint": "Wymaga włączenia ustawienia systemowego „Atuty kampanii”. Dodaje sekcję atutów kampanii dla postaci dwuklasowych. Moduł *nie* przenosi automatycznie atutów z poprzedniej sekcji ani z sekcji atutów dodatkowych. Aby utworzyć klasę dla postaci, użyj też makra Dual Class.",
+        "name": "Dodaje miejsca na atuty postaci dwuklasowych. Po zmianie odśwież stronę (F5).",
+        "title": "Atuty postaci dwuklasowych"
       },
       "logLevel": {
-        "name": "Poziom logów",
-        "hint": "Poziom logów",
-        "trace": "Trasa",
+        "name": "Poziom rejestrowania zdarzeń",
+        "hint": "Poziom rejestrowania zdarzeń",
+        "trace": "Śledzenie",
         "debug": "Debugowanie",
-        "info": "Info",
+        "info": "Informacje",
         "warn": "Ostrzeżenie",
         "error": "Błąd",
         "off": "Wyłączony"
       },
       "moveBeforeCurrentCombatantContextMenu": {
-        "name": "Przesunięcie wybranego walczącego przed bieżącego walczącego."
+        "name": "Przesuń zaznaczonego uczestnika walki przed aktywnego."
       },
       "moveBeforeCurrentCombatantKey": {
-        "hint": "Powiązanie klawiszy świata do przeniesienia wybranego walczącego przed bieżącego walczącego, zwykle dlatego, że bieżący walczący zabił wybranego walczącego. Ze względu na zaokrąglanie, kilku walczących może wykazywać tę samą inicjatywę na liście.",
-        "name": "(Świat), aby przesunąć wybranego walczącego przed bieżącego walczącego."
+        "hint": "Skrót klawiszowy dla całego świata. Przesuwa zaznaczonego uczestnika walki tuż przed aktywnego, zwykle gdy ten go zabije. Po zaokrągleniu kilka postaci może mieć na liście taką samą inicjatywę.",
+        "name": "(Świat) Skrót klawiszowy do przesunięcia zaznaczonego uczestnika walki przed aktywnego."
       },
       "mystificationSettings": {
         "hint": "Włącz i skonfiguruj utajnianie NPC",
@@ -561,118 +562,118 @@
         "name": "Ustawienia utajniania postaci niezależnych"
       },
       "notifications": {
-        "cantMystify": "Nie możesz utajnić tego tokena. Czy jest na aktywnej scenie i czy jesteś MG?"
+        "cantMystify": "Nie można utajnić nazwy tego tokenu. Czy token znajduje się na aktywnej scenie i czy masz uprawnienia MG?"
       },
       "npcMystifier": {
-        "hint": "Zaznacz, aby włączyć funkcję zamiany tokenów, zmieniającą nazwy tokenów w aktywnej scenie na podstawie ich cech, jeśli podczas dodawania do sceny zostanie kliknięty klawisz Ctrl (konfigurowalny). Zapisz ustawienia, aby wyświetlić/ukryć dodatkowe opcje. Zawsze wyklucza członków drużyny.",
-        "name": "Włącz utajnienie npc."
+        "hint": "Przytrzymaj Ctrl podczas dodawania tokenów do aktywnej sceny, aby zastąpić ich nazwy opisami opartymi na cechach. Możesz zmienić ten klawisz. Zapisz ustawienia, aby pokazać lub ukryć dodatkowe opcje. Funkcja zawsze pomija członków drużyny.",
+        "name": "Włącz utajnianie nazw bohaterów niezależnych."
       },
       "npcMystifierAddRandomProperty": {
-        "hint": "Wybierz typ losowej właściwości, którą chcesz dodać podczas mistyfikacji tokenów, które opcjonalnie można zachować.",
-        "name": "Dodaj losową właściwość wybranego typu do nazwy",
+        "hint": "Wybierz rodzaj losowego dodatku do zastępczej nazwy tokenu. Możesz go zachować po przywróceniu nazwy.",
+        "name": "Dodaj do nazwy losowy element wybranego rodzaju",
         "none": "Brak",
-        "numberPostfix": "Liczba jako przedrostek",
-        "wordPrefix": "Słowo jako przedrostek"
+        "numberPostfix": "Liczba na końcu",
+        "wordPrefix": "Słowo na początku"
       },
       "npcMystifierBlacklist": {
-        "hint": "Dodaj słowa, aby odfiltrować zawartość tej oddzielonej przecinkami listy bloków z utajnianej nazwy.",
-        "name": "Lista blokowanych cech, których nigdy nie należy dodawać"
+        "hint": "Wpisz po przecinku słowa, które mają zostać usunięte z nazwy zastępczej.",
+        "name": "Cechy pomijane w nazwach"
       },
       "npcMystifierDemystifyAllTokensBasedOnTheSameActor": {
-        "hint": "Sprawdź, czy wszystkie utajnienia działają na wszystkie tokeny oparte na tym samym aktorze.",
-        "name": "Odkrywanie wszystkich tokenów aktora"
+        "hint": "Zaznacz, aby zmiany nazw obejmowały wszystkie tokeny tego samego aktora.",
+        "name": "Ujawnij nazwy wszystkich tokenów aktora"
       },
       "npcMystifierDemystifyToOriginalTokenName": {
-        "hint": "Podczas demistyfikacji tokenu przywróć jego oryginalną nazwę zamiast używać nazwy prototypowego tokenu aktora.",
-        "name": "Przywróć oryginalną nazwę tokenu podczas demistyfikacji"
+        "hint": "Gdy ujawniasz nazwę tokenu, przywróć jego pierwotną nazwę zamiast nazwy tokenu wzorcowego aktora.",
+        "name": "Przywracaj pierwotną nazwę tokenu przy ujawnianiu"
       },
       "npcMystifierExcludeActorTypes": {
-        "hint": "Rozdzielona przecinkami lista typów aktorów, które mają zostać wykluczone z mistyfikacji (tj. jeden lub więcej z następujących typów: army,character,familiar,hazard,loot,npc,party,vehicle)",
-        "name": "Typy aktorów, których należy wykluczyć z mistyfikacji"
+        "hint": "Oddzielone przecinkami typy aktorów, których nazw nie należy utajniać (do wyboru: army,character,familiar,hazard,loot,npc,party,vehicle)",
+        "name": "Typy aktorów wyłączone z utajniania nazw"
       },
       "npcMystifierIcon": {
         "hint": "Ikona Font Awesome, która ma być używana do przełączania trybu ukrywania. Musi to być prawidłowa klasa ikony Font Awesome (np. `fa-solid fa-eye-slash` lub `fa-solid fa-user-secret`).",
-        "name": "Ikona Mistyfikacji"
+        "name": "Ikona utajniania nazw"
       },
       "npcMystifierKeepRandomProperty": {
-        "hint": "Zaznacz, aby zachować numer postfix/prefiks słowa *w tym samym formacie, co obecnie skonfigurowano w tym module* (jeśli istnieje) jako postfix/prefiks nazwy podczas mistyfikacji/demistyfikacji tokenów.",
-        "name": "Zachowaj prefiks/postfiks podczas utajniania/odkrywania."
+        "hint": "Przy utajnianiu i ujawnianiu nazwy zachowuj liczbę na końcu lub słowo na początku, jeśli występuje *w formacie ustawionym w tym module*.",
+        "name": "Zachowuj początek i końcówkę nazwy przy utajnianiu i ujawnianiu."
       },
       "npcMystifierModifierKey": {
         "alt": "Alt",
         "always": "Zawsze",
-        "control": "Control",
-        "meta": "⌘ (Mac)/⊞ (windows)",
+        "control": "Ctrl",
+        "meta": "Meta / ⌘ (Command) / ⊞ (Windows)",
         "disabled": "Wyłączony",
-        "hint": "Wybierz, aby włączyć ustawienie, które klawisze należy przytrzymać, aby ukryć token podczas przeciągania go do aktywnej sceny. Pamiętaj, że jeśli wybierzesz Alt (nie jest to ustawienie domyślne), token zostanie również ukryty.",
-        "name": "Klucz do utajniania podczas przeciągania do sceny"
+        "hint": "Wybierz klawisz, który trzeba przytrzymać podczas przeciągania tokenu na aktywną scenę, aby utajnić jego nazwę. Jeśli wybierzesz Alt, ukryjesz także sam token. Domyślnie używany jest inny klawisz.",
+        "name": "Klawisz utajniania nazwy przy przeciąganiu tokenu na scenę"
       },
       "npcMystifierMystifyKey": {
-        "hint": "Ustawienie powiązania klawiszy w celu utajniania wybranych tokenów.",
-        "name": "Skrót do utajniania wybranych tokenów"
+        "hint": "Ustaw skrót klawiszowy do utajniania nazw zaznaczonych tokenów.",
+        "name": "Skrót do utajniania nazw zaznaczonych tokenów"
       },
       "npcMystifierNoMatch": {
-        "hint": "Tekst do użycia, gdy nie znaleziono pasującej cechy, więc nazwa byłaby pusta (pusty ciąg zostanie ustawiony na \"...\")",
-        "name": "Brak pasującego tekstu"
+        "hint": "Tekst używany, gdy żadna cecha nie pasuje i nazwa byłaby pusta. (Pozostaw pole puste, aby użyć „...”)",
+        "name": "Tekst przy braku dopasowania"
       },
       "npcMystifierPostfix": {
-        "hint": "Dodaje tekst do postfiksu nowej nazwy, domyślnie '' (przykład: 'Creature'), jeśli pasuje do nazwy tabeli rzutów (domyślnie jest to dołączona tabela 'Workbench Adjectives'), losowy wynik tekstowy z tej tabeli zostanie użyty jako postfiks. Zostanie on dodany *przed* dowolnym losowym prefiksem właściwości (patrz również opcja prefiksu)",
-        "name": "Postfiks słowa lub tabeli rzutu"
+        "hint": "Wpisz tekst dodawany na końcu nazwy, np. „Istota”. Domyślnie pole jest puste. Jeśli podasz nazwę tabeli rzutów, moduł wylosuje z niej tekst (domyślna tabela to „Workbench Adjectives”). Ten tekst zostanie dodany *przed* losowym przedrostkiem. (Zobacz też opcję przedrostka.)",
+        "name": "Końcówka nazwy – słowo lub tabela rzutów"
       },
       "npcMystifierPrefix": {
-        "hint": "Dodaje tekst do prefiksu nowej nazwy (infix, jeśli powyżej wybrano losową właściwość słowa), domyślnie '' (przykład: 'Unknown'), jeśli pasuje do nazwy tabeli rzutu, losowy wynik tekstowy z tej tabeli zostanie użyty jako prefiks.  Zostanie on dodany *po* dowolnym postfiksie właściwości losowej (patrz również opcja prefiksu)",
-        "name": "Prefiks słowa lub tabeli rzutu"
+        "hint": "Wpisz tekst dodawany na początku nazwy, np. „Nieznana”. Jeśli powyżej wybrano losowe słowo, tekst znajdzie się wewnątrz nazwy. Domyślnie pole jest puste. Podanie nazwy tabeli rzutów pozwala wylosować z niej tekst. Zostanie on dodany *po* losowej końcówce. (Zobacz też opcję przedrostka.)",
+        "name": "Początek nazwy – słowo lub tabela rzutów"
       },
       "npcMystifierRandomPropertySkipForUnique": {
-        "hint": "Zaznacz, aby pominąć dodawanie losowej właściwości podczas mistyfikacji unikalnych tokenów. (Tzn. zostanie zachowana po demistyfikacji tokenu)",
-        "name": "Pomiń losową trwałą cechę dla unikalnych tokenów."
+        "hint": "Przy utajnianiu nazw unikatowych tokenów pomijaj losowy dodatek. (Zwykle pozostaje on po ujawnieniu nazwy tokenu.)",
+        "name": "Pomijaj losowy stały dodatek do nazw unikatowych tokenów."
       },
       "npcMystifierUseCreatureTraits": {
-        "hint": "Zaznacz, aby użyć wszystkich \"cech stworzenia\" zdefiniowanych w systemie pf2e w utajnianej nazwie.",
+        "hint": "W nazwie zastępczej użyj wszystkich cech istoty zdefiniowanych w systemie PF2e.",
         "name": "Używaj cech stworzeń."
       },
       "npcMystifierUseCreatureTypesTraits": {
-        "hint": "Sprawdź, czy używasz cech identyfikacji stworzeń (patrz https://2e.aonprd.com/Rules.aspx?ID=2641) w ukrytej nazwie.",
-        "name": "Używanie cech identyfikacyjnych stworzeń"
+        "hint": "Zaznacz, aby użyć cech rozpoznawczych istoty (zobacz https://2e.aonprd.com/Rules.aspx?ID=2641) w nazwie zastępczej.",
+        "name": "Użyj cech identyfikacyjnych istoty"
       },
       "npcMystifierUseEliteWeak": {
-        "hint": "Zaznacz, aby użyć nazwy elitarny/słaby w nazwie mistyfikatora.",
-        "name": "Użyj statusu elitarny/słaby"
+        "hint": "Uwzględnij w nazwie zastępczej oznaczenie „elitarny” lub „słaby”.",
+        "name": "Użyj oznaczenia „elitarny” lub „słaby”"
       },
       "npcMystifierUseOtherTraits": {
-        "hint": "Sprawdź, czy używane są wszystkie cechy tokenów, które nie zostały uwzględnione w żadnym z powyższych ustawień w nazwie mistyfikacji.",
+        "hint": "W nazwie zastępczej użyj wszystkich cech tokenu, których nie uwzględniają powyższe ustawienia.",
         "name": "Użyj innych cech"
       },
       "npcMystifierUseRarities": {
-        "hint": "Zaznacz, aby używać rzadkości w utajnionej nazwie.",
+        "hint": "Uwzględnij rzadkość w nazwie zastępczej.",
         "name": "Użyj rzadkości"
       },
       "npcMystifierUseRaritiesReplacement": {
-        "hint": "W tym polu tekstowym wprowadź słowo, którym chcesz zastąpić rzadkości większe niż Common (np. \"Unusual\"). Jeśli pole jest puste, nie zmienia wyświetlanej rzadkości.",
-        "name": "Zastąp rzadkości rzadsze niż powszechne"
+        "hint": "Wpisz słowo, które zastąpi wszystkie stopnie rzadkości powyżej pospolitego (np. „Nietypowy”). Pozostaw pole puste, aby wyświetlać rzeczywistą rzadkość.",
+        "name": "Zastąp oznaczenia rzadkości powyżej pospolitej"
       },
       "npcMystifierUseSize": {
-        "hint": "Zaznacz, aby użyć rozmiaru aktora w utajnionej nazwie",
+        "hint": "Uwzględnij rozmiar aktora w nazwie zastępczej",
         "name": "Użyj rozmiaru aktora"
       },
       "npcMystifierWordPrefix": {
-        "hint": "Dodaje losowe słowo z podanej tabeli rzutów jako prefiks, jeśli wybrano opcję \"Prefiks słowa\").",
+        "hint": "Jeśli wybrano opcję „Słowo na początku”, moduł doda na początku nazwy losowe słowo ze wskazanej tabeli rzutów.",
         "name": "Dodaj losowe słowo z podanej tabeli rzutów"
       },
       "npcMystifyAllPhysicalMagicalItems": {
-        "hint": "Automatycznie utajnia wszelkie nietrwałe przedmioty fizyczne, które są alchemiczne lub magiczne, zgodnie z tym, co wybrano w rozwijanym menu, jeśli włączone jest ustawienie systemu PF2e \"NPC są łupem\".",
-        "name": "Utajnia alchemiczne i magiczne przedmioty na npc, jeśli ustawienie systemu PF2e \"NPC są łupem\" jest włączone.",
-        "no": "Brak mistyfikacji przedmiotów",
-        "onScene": "Utajnianie przedmiotów po dodaniu npc do sceny",
-        "onZeroHp": "Utajnianie przedmiotów na npc osiągającym 0 PW"
+        "hint": "Jeśli system PF2e pozwala przeszukiwać ekwipunek bohaterów niezależnych, automatycznie utajniaj ich fizyczne przedmioty alchemiczne lub magiczne zgodnie z wyborem z listy. Pomiń przedmioty tymczasowe.",
+        "name": "Utajniaj przedmioty alchemiczne i magiczne bohaterów niezależnych, jeśli ustawienia PF2e pozwalają przeszukiwać ich ekwipunek.",
+        "no": "Nie utajniaj przedmiotów",
+        "onScene": "Utajnij przedmioty przy dodaniu bohatera niezależnego do sceny",
+        "onZeroHp": "Utajnij przedmioty, gdy bohater niezależny straci wszystkie punkty wytrzymałości"
       },
       "npcMystifyAllPhysicalMagicalItemsOfThisLevelOrGreater": {
         "hint": "Utajniaj przedmioty tylko wtedy, gdy są tego poziomu lub wyższego.",
         "name": "Utajniaj przedmioty tylko wtedy, gdy są tego poziomu lub wyższego."
       },
       "npcMystifyAllPhysicalMagicalItemsOfThisLevelOrGreaterUsingPartyLevel": {
-        "hint": "Utajniaj przedmioty tylko wtedy, gdy są równe lub wyższe niż poziom drużyny. Zastępuje ręczne wprowadzanie.",
-        "name": "Utajniaj przedmioty tylko wtedy, gdy ich poziom jest równy lub wyższy od poziomu drużyny."
+        "hint": "Po zaznaczeniu tej opcji listy pokazują wartości względem poziomu drużyny (np. „Poz. drużyny + 3”). Po jej wyłączeniu pokazują stałe poziomy od 0 do 20.",
+        "name": "Ustal progi dla poszczególnych stopni rzadkości względem poziomu drużyny"
       },
       "npcMystifyAllPhysicalMagicalItemsOfThisLevelOrGreaterMultiplier": {
         "hint": "...zmodyfikowany przez ten mnożnik (tak, wiem, powinienem pokazać ostateczną wartość)",
@@ -683,79 +684,283 @@
         "name": "Utajniaj przedmioty tylko wtedy, gdy są tej lub wyższej rzadkości."
       },
       "npcRoller": {
-        "hint": "Zaznacz, aby włączyć narzędzie NPC do szybkiego rzutu.",
-        "name": "Włącz narzędzie NPC do szybkiego rzutu"
+        "hint": "Zaznacz, aby włączyć szybki generator BN.",
+        "name": "Włącz generator BN"
       },
       "npcScaler": {
-        "hint": "Zaznacz, aby zezwolić na skalowanie postaci niezależnych",
-        "name": "Zezwól na skalowanie postaci niezależnych"
+        "hint": "Zaznacz, aby zezwolić na skalowanie bohaterów niezależnych",
+        "name": "Zezwól na skalowanie bohaterów niezależnych"
       },
       "qolWorldSettings": {
-        "hint": "Włączanie i konfigurowanie ustawień Quality of Life dla MG",
-        "label": "Zarządzaj ustawieniami QoL dla Świata",
-        "name": "Ustawienia QoL Świata"
+        "hint": "Włącz i skonfiguruj ułatwienia dla MG",
+        "label": "Zarządzaj ułatwieniami w świecie gry",
+        "name": "Ułatwienia w świecie gry"
       },
       "reminderBreathWeapon": {
         "defaultName": "Zionięcie",
-        "hint": "Zaznacz, aby ustawić przypomnienie o użyciu umiejętności doładowania (np. broni oddechowej).",
-        "name": "Przypomnienie o doładowaniu (np. broni oddechowej)",
-        "source": "Przypomnienie o doładowaniu utworzone przez PF2e Workbench",
-        "used": "Użyty "
+        "hint": "Zaznacz, aby przypominać o ponownej dostępności zdolności wymagających odnowienia (np. zionięcia).",
+        "name": "Przypomnienie o odnowieniu zdolności (np. zionięcia)",
+        "source": "Przypomnienie o odnowieniu zdolności utworzone przez PF2e Workbench",
+        "used": "Użyto "
       },
       "reminderBreathWeaponHidden": {
-        "hint": "Zaznacz, aby ukryć przypomnienie przed graczami.",
-        "name": "... ale ukryj ikonę przed graczami."
+        "hint": "Ukryj przypomnienie, jeśli zdolności użyła postać spoza drużyny.",
+        "name": "... ale ukrywaj przypomnienia dla postaci spoza drużyny."
       },
       "reminderCannotAttack": {
         "dead": "nie żyje",
         "defeated": "jest pokonany",
-        "dying": "jest umierający",
-        "hasNoHp": "nie ma PW",
-        "hint": "Zaznacz aby pokazać przypomnienie jeśli atakujesz tokenem, który nie może atakować z powodu bycia nieprzytomnym/martwym/pokonanym/brak PW/itd.",
-        "name": "Przypomnienie, jeśli atakowanie tokenem nie jest możliwe",
-        "info": "Czy jesteś pewien tego {title}? {actorName} {reason}, a więc raczej nie będzie w stanie zaatakować...",
-        "error": "{title} anulowany przez {actorName} z powodu {reason}.",
+        "dying": "umiera",
+        "hasNoHp": "nie ma punktów wytrzymałości",
+        "hint": "Wyświetlaj ostrzeżenie przy próbie ataku tokenem, który nie może atakować, np. z powodu utraty przytomności, śmierci, porażki lub braku punktów wytrzymałości.",
+        "name": "Ostrzegaj przed atakiem tokenem, który nie może atakować",
+        "info": "Czy na pewno wykonać „{title}”? {actorName} {reason}, więc prawdopodobnie nie może zaatakować...",
+        "error": "Anulowano „{title}”, ponieważ {actorName} {reason}.",
         "petrified": "jest skamieniały",
         "restrained": "jest obezwładniony",
         "unconscious": "jest nieprzytomny",
-        "no": "Nie przypominaj",
+        "no": "Bez przypomnienia",
         "reminder": "Przypomnienie",
         "cancelAttack": "Anuluj atak, jeśli nie możesz zaatakować"
       },
       "reminderCannotAttackIgnoreDeadEidolon": {
-        "hint": "Zaznacz, aby eidolony, które są martwe/nie mają PW, mogły atakować bez przypomnienia.",
+        "hint": "Zezwól martwym eidolonom i eidolonom bez punktów wytrzymałości na atakowanie bez ostrzeżenia.",
         "name": "Eidolony mogą atakować, gdy są martwe"
       },
       "remindersSettings": {
-        "hint": "Włączanie i konfigurowanie różnych przypomnień",
+        "hint": "Włącz i skonfiguruj przypomnienia",
         "label": "Zarządzaj ustawieniami przypomnień",
         "name": "Ustawienia przypomnień"
       },
       "reminderTargeting": {
-        "hint": "Zaznacz, aby wyświetlić przypomnienie o celowaniu w walce.",
-        "name": "Przypomnienie o celowaniu",
-        "info": "Wyceluj, zanim zaatakujesz.",
-        "error": "{title} anulowane, ponieważ musisz namierzyć cel przed atakiem.",
-        "no": "Brak przypomnienia",
+        "hint": "Zaznacz, aby przypominać o wskazaniu celu podczas walki.",
+        "name": "Przypomnienie o wskazaniu celu",
+        "info": "Wskaż cel przed atakiem.",
+        "error": "Anulowano „{title}”, ponieważ przed atakiem trzeba wskazać cel.",
+        "no": "Bez przypomnienia",
         "reminder": "Przypomnienie",
-        "mustTarget": "Anulowanie nieukierunkowanego ataku"
+        "mustTarget": "Anuluj atak bez wskazanego celu"
       },
       "tokenAnimation": {
         "hint": "Włącz, aby zmienić animację ruchu tokenów. Może to powodować problemy z modułem Multilevel Tokens.",
-        "name": "Włącz, aby zmienić animację ruchu tokena."
+        "name": "Włącz zmianę animacji ruchu tokenów."
       },
       "tokenAnimationSpeed": {
-        "hint": "Zmiana prędkości animacji ruchu tokenu (domyślna wartość to 6).",
-        "name": "Zmiana prędkości animacji ruchu tokena."
+        "hint": "Dostosuj szybkość animacji ruchu tokenów (domyślnie 6).",
+        "name": "Dostosuj szybkość animacji ruchu tokenów."
       },
       "workbenchVersion": {
         "hint": "Wersja, na której przeprowadzono ostatnią migrację. Może być niższa niż wersja modułu. Nie modyfikuj tego, chyba że wiesz, co robisz.",
-        "name": "Wersja migracyjna Workbench"
+        "name": "Wersja ostatniej migracji Workbench"
       },
       "pauseImageNoSpin": {
-        "hint": "Zatrzymaj obracanie się obrazu pauzy.",
-        "name": "Zatrzymaj obracanie się obrazu w trybie pauzy"
+        "hint": "Zatrzymaj obracanie obrazu na ekranie pauzy.",
+        "name": "Zatrzymaj obracanie obrazu na ekranie pauzy"
+      },
+      "allowDebtItems": {
+        "hint": "Jeśli postaci brakuje pieniędzy na pokrycie pełnego kosztu nauki zaklęcia lub zakupu księgi zaklęć, na jej karcie pojawi się przedmiot reprezentujący dług. Po wyłączeniu tej opcji brak środków przerwie akcję i wyświetli wiadomość na czacie.",
+        "name": "Zezwól na zapisywanie długów na karcie postaci"
+      },
+      "borrowArcaneSpellDcAdjustment": {
+        "hint": "Modyfikator poziomu trudności przy użyciu akcji „Pożyczenie zaklęcia arkanicznego”. Domyślnie 0 (choć test powinien być pewnie nieco łatwiejszy).",
+        "name": "Modyfikator poziomu trudności pożyczenia zaklęcia arkanicznego"
+      },
+      "repertoireRetrainCost": {
+        "hint": "Zasada domowa: Przy zmianie zaklęcia w repertuarze w ramach przeszkolenia pobierz równowartość 7 dni zarobków mistrza na poziomie postaci.",
+        "name": "Zasada domowa: Opłata za przeszkolenie w zakresie repertuaru"
+      },
+      "repertoireSwapOutCommon": {
+        "hint": "Zasada domowa: Pozwól wymieniać w repertuarze także zaklęcia pospolite na niepospolite lub rzadsze. Domyślnie wyłączone.",
+        "name": "Zasada domowa: Zezwól na wymianę pospolitych zaklęć z repertuaru"
+      },
+      "canvasFeaturesSettings": {
+        "hint": "Wskaźnik na planszy, sygnały, szybkość animacji tokenów i wygląd ekranu pauzy.",
+        "label": "Zarządzaj ustawieniami funkcji planszy",
+        "name": "Ustawienia funkcji planszy"
+      },
+      "canvasPointer": {
+        "hint": "Po włączeniu tej opcji przytrzymanie klawisza wskaźnika nad planszą zastąpi zwykły kursor dużą ikoną Font Awesome.",
+        "name": "Włącz wskaźnik na planszy"
+      },
+      "canvasPointerBroadcastInterval": {
+        "hint": "Odstęp w milisekundach między wysyłaniem pozycji wskaźnika do innych użytkowników. Niższe wartości zapewniają płynniejszy ruch, ale zwiększają ruch sieciowy. Domyślnie 10.",
+        "name": "Odstęp między aktualizacjami pozycji wskaźnika (ms)"
+      },
+      "canvasPointerIcon": {
+        "hint": "Klasy ikony Font Awesome wyświetlanej po włączeniu wskaźnika na planszy (np. fa-regular fa-hand-point-down, fa-solid fa-arrow-pointer).",
+        "name": "Klasa ikony wskaźnika na planszy"
+      },
+      "canvasPointerKey": {
+        "hint": "Przytrzymaj ten klawisz, gdy kursor jest nad planszą, aby wyświetlić wybraną ikonę. Zwolnij go, aby przywrócić zwykły kursor. Domyślnie X.",
+        "name": "Klawisz wskaźnika na planszy"
+      },
+      "canvasPointerPingMode": {
+        "hint": "Określa działanie kliknięcia przy aktywnym wskaźniku. Po włączeniu tej opcji pojawią się dodatkowe ustawienia.",
+        "name": "Rodzaj sygnału",
+        "none": "Bez sygnału",
+        "sound": "Sygnał dźwiękowy",
+        "visual": "Sygnał wizualny",
+        "visualAndSound": "Sygnał dźwiękowy i wizualny"
+      },
+      "canvasPointerPingSound": {
+        "hint": "Plik dźwiękowy odtwarzany po wysłaniu sygnału. Pozostaw to pole puste, aby wyświetlać tylko sygnał wizualny.",
+        "name": "Plik dźwiękowy sygnału"
+      },
+      "canvasPointerPingVolume": {
+        "hint": "Głośność sygnału w zakresie od 0 do 1. Domyślnie 0,2.",
+        "name": "Głośność sygnału"
+      },
+      "selectCurrentCombatantOnTurnStart": {
+        "hint": "Ustawienie lokalne, które na początku tury automatycznie zaznacza token uczestnika rozpoczynającego turę.",
+        "name": "Automatycznie zaznaczaj aktywnego uczestnika na początku tury"
+      },
+      "clearCombatantTargetsOnTurnEnd": {
+        "hint": "Ustawienie lokalne, które na końcu tury automatycznie usuwa zaznaczenie celów aktywnego uczestnika walki.",
+        "name": "Automatycznie usuwaj zaznaczenie celów na końcu tury"
+      },
+      "rememberAndReaddCombatantTargets": {
+        "hint": "Ustawienie lokalne, które zapamiętuje cele aktywnego uczestnika walki i zaznacza je ponownie na początku jego następnej tury.",
+        "name": "Zapamiętuj cele i przywracaj je na początku następnej tury"
+      },
+      "enableGeneralLearnSpell": {
+        "hint": "Gdy postać dodaje zaklęcie, zapytaj o zastosowanie zasad nauki zaklęcia (test umiejętności, koszt materiałów i wpis do księgi zaklęć u postaci przygotowujących zaklęcia). Pomiń postacie na 1. poziomie z 0 PD.",
+        "name": "Włącz zasady nauki zaklęć dla wszystkich postaci"
+      },
+      "experimentalToolbeltSaveIntegration": {
+        "hint": "Eksperymentalne: Połącz automatyczne rzuty na obrażenia zaklęć z rzutem obronnym z funkcją Target Helper modułu PF2e Toolbelt. (Włącz Target Helper w PF2e Toolbelt oraz automatyczne rzuty na obrażenia takich zaklęć w lokalnych ustawieniach Workbench.)",
+        "name": "Eksperymentalne: Włącz integrację rzutów obronnych z PF2e Toolbelt"
+      },
+      "itemMystificationSettings": {
+        "hint": "Skonfiguruj utajnianie przedmiotów BN",
+        "label": "Zarządzaj ustawieniami utajniania przedmiotów BN",
+        "name": "Ustawienia utajniania przedmiotów BN"
+      },
+      "learnSpellDcAdjustment": {
+        "hint": "Zmień poziom trudności nauki zaklęcia o podaną wartość. Liczba ujemna ułatwia test, a dodatnia go utrudnia. Zmiana następuje po uwzględnieniu rzadkości zaklęcia.",
+        "name": "Modyfikator poziomu trudności nauki zaklęcia"
+      },
+      "learnSpellDestroyScroll": {
+        "hint": "Określa, kiedy zniszczyć zwój podczas nauki zaklęcia. Opcja „Przy użyciu” niszczy zwój niezależnie od wyniku, a „Po sukcesie” tylko po udanym teście nauki zaklęcia.",
+        "name": "Zniszcz zwój przy nauce zaklęcia",
+        "onSuccess": "Po sukcesie",
+        "onUse": "Przy użyciu",
+        "no": "Nie"
+      },
+      "mystifyThreshold": {
+        "hintAbs": "Stały próg poziomu przedmiotu. Przedmiot zostanie utajniony, gdy jego poziom osiągnie lub przekroczy tę wartość.",
+        "hintPl": "Modyfikator poziomu drużyny. Przedmiot zostanie utajniony, gdy jego poziom osiągnie lub przekroczy poziom drużyny powiększony o modyfikator.",
+        "minus1": "Poz. drużyny − 1",
+        "minus2": "Poz. drużyny − 2",
+        "minus3": "Poz. drużyny − 3",
+        "minus4": "Poz. drużyny − 4",
+        "nameAbsCommon": "Stały próg utajniania – przedmioty pospolite",
+        "nameAbsRare": "Stały próg utajniania – przedmioty rzadkie",
+        "nameAbsUncommon": "Stały próg utajniania – przedmioty niepospolite",
+        "nameAbsUnique": "Stały próg utajniania – przedmioty unikatowe",
+        "namePlCommon": "Próg względem poziomu drużyny – przedmioty pospolite",
+        "namePlRare": "Próg względem poziomu drużyny – przedmioty rzadkie",
+        "namePlUncommon": "Próg względem poziomu drużyny – przedmioty niepospolite",
+        "namePlUnique": "Próg względem poziomu drużyny – przedmioty unikatowe",
+        "notMystified": "Bez utajniania",
+        "plus0": "Poz. drużyny",
+        "plus1": "Poz. drużyny + 1",
+        "plus2": "Poz. drużyny + 2",
+        "plus3": "Poz. drużyny + 3",
+        "plus4": "Poz. drużyny + 4"
+      },
+      "npcMystificationSettings": {
+        "hint": "Włącz i skonfiguruj utajnianie nazw tokenów BN",
+        "label": "Zarządzaj ustawieniami utajniania nazw tokenów BN",
+        "name": "Ustawienia utajniania nazw tokenów BN"
+      },
+      "npcMystifierIncludeCreaturesOfThisLevelOrGreater": {
+        "hint": "Twórz nazwy na podstawie cech (ustawienia poniżej) tylko dla istot na tym lub wyższym poziomie. Wartość −1 wyłącza próg. Nazwy wszystkich istot nadal będą utajniane.",
+        "name": "Minimalny poziom istoty do tworzenia nazw na podstawie cech"
+      },
+      "npcMystifierIncludeCreaturesOfThisLevelOrGreaterUsingPartyLevel": {
+        "hint": "Przyjmij poziom drużyny jako minimalny poziom istoty do tworzenia nazw na podstawie cech. To ustawienie zastępuje wartość wpisaną ręcznie.",
+        "name": "Twórz nazwy na podstawie cech od poziomu drużyny wzwyż"
+      },
+      "npcMystifierIncludeCreaturesOfThisRarityOrGreater": {
+        "hint": "Twórz nazwy na podstawie cech (ustawienia poniżej) tylko dla istot o tej lub wyższej rzadkości. Nazwy wszystkich istot nadal będą utajniane.",
+        "name": "Minimalna rzadkość istoty do tworzenia nazw na podstawie cech"
+      },
+      "playerAbcdRarityColour": {
+        "hint": "Ustawienie lokalne, które wyróżnia na karcie postaci nazwy pochodzenia, przeszłości, klasy i bóstwa kolorami odpowiadającymi ich rzadkości.",
+        "name": "Koloruj nazwy pochodzenia, przeszłości, klasy i bóstwa na karcie postaci według rzadkości."
+      },
+      "showCharacterOglTag": {
+        "clickToView": "Kliknij, aby zobaczyć przedmioty na licencji OGL",
+        "hint": "Ustawienie świata, które dodaje na karcie postaci znacznik LICENSE:OGL, jeśli postać ma przedmioty na licencji OGL. Kliknij znacznik, aby zobaczyć ich listę.",
+        "name": "Pokazuj znacznik OGL na kartach postaci.",
+        "noOglContent": "Ta postać nie ma treści na licencji OGL.",
+        "oglItemsFound": "Przedmioty tej postaci na licencji OGL ({count}):",
+        "title": "Treści na licencji OGL"
+      },
+      "showItemLicenseTags": {
+        "hint": "Ustawienie świata, które wyświetla znacznik LICENSE:ORC lub LICENSE:OGL w sekcji szczegółów na kartach przedmiotów.",
+        "name": "Pokazuj oznaczenia licencji na kartach przedmiotów."
       }
+    },
+    "spellShared": {
+      "alreadyKnown": "Postać zna już zaklęcie „{name}”.",
+      "currencyCredits": "Kredyty: {amount}",
+      "currencyGp": "{amount} sz",
+      "debtItemCreated": "<strong>{actor}</strong> zaciąga dług w wysokości {amount} na materiały do nauki zaklęcia <em>{spellName}</em>.",
+      "debtItemDescriptionForSpell": "Dług w wysokości {amount} za materiały do nauki zaklęcia <em>{spellName}</em>.",
+      "debtItemDescriptionNoSpellbook": "Dług w wysokości {amount} za materiały do nauki zaklęć.",
+      "debtItemName": "Dług: {amount}",
+      "insufficientFundsForLearn": "<strong>{actor}</strong> nie ma środków na pokrycie kosztu nauki zaklęcia „{spellName}” ({cost}). Nauka jest niemożliwa.",
+      "learnAnywayNo": "Zrezygnuj z nauki",
+      "learnAnywayYes": "Naucz się mimo to",
+      "learnFailureOverridden": "<strong>{actor}</strong> pomija wcześniejszą nieudaną próbę nauki i dodaje zaklęcie <em>{spellName}</em>.",
+      "learnNoCompatibleEntry": "Nie znaleziono pasującej sekcji rzucania zaklęć.",
+      "learnNoSkill": "Nie znaleziono umiejętności odpowiadającej tradycji tej sekcji.",
+      "learnResultCriticalFailure": "<strong>Krytyczna porażka!</strong> {actor} zużywa połowę materiałów ({cost}) i nie opanowuje zaklęcia „{spellName}”. Poświęcony czas: {hours}. Koszt został już odliczony. Kolejna próba jest możliwa po awansie na następny poziom.",
+      "learnResultCriticalSuccess": "<strong>Krytyczny sukces!</strong> {actor} zużywa połowę materiałów ({cost}) i opanowuje zaklęcie „{spellName}”. Poświęcony czas: {hours}. Koszt został już odliczony.",
+      "learnResultFailure": "<strong>Porażka.</strong> {actor} nie opanowuje zaklęcia „{spellName}”. Materiały pozostają nienaruszone. Poświęcony czas: {hours}. Kolejna próba jest możliwa po awansie na następny poziom.",
+      "learnResultSuccess": "<strong>Sukces!</strong> {actor} zużywa materiały ({cost}) i opanowuje zaklęcie „{spellName}”. Poświęcony czas: {hours}. Koszt został już odliczony.",
+      "learnSpellAddPrevented": "Nie udało się automatycznie dodać zaklęcia. Przeciągnij je ręcznie na kartę postaci.",
+      "learnSpellBatchDialogMessage": "Czy zastosować zasady nauki zaklęć do całej grupy (liczba zaklęć: {count})? Jeśli wszystkie testy umiejętności się powiodą, szacowany łączny koszt wyniesie {cost}, a czas nauki {time}.",
+      "learnSpellBatchDialogTitle": "Nauczyć się zaklęć?",
+      "learnSpellBatchLearnAlreadyKnown": "(już znane)",
+      "learnSpellCancel": "Anuluj",
+      "learnSpellDialogMessage": "Czy zastosować zasady nauki zaklęcia „{spellName}”? Jeśli wszystkie testy umiejętności się powiodą, szacowany koszt wyniesie {cost}, a czas nauki {time}.",
+      "learnSpellDialogTitle": "Nauczyć się zaklęcia?",
+      "learnSpellFailed": "Nie udało się przeprowadzić nauki zaklęcia <em>{name}</em>. Szczegóły znajdziesz w konsoli (F12).",
+      "learnSpellInvalidRank": "Nie udało się ustalić rangi zaklęcia. Jego dane mogą być niekompletne.",
+      "learnSpellNo": "Pomiń test i koszt",
+      "learnSpellSkipped": "<strong>{actor}</strong> dodaje zaklęcie <em>{spellName}</em> bez testu umiejętności i bez ponoszenia kosztu materiałów.",
+      "learnSpellTime10Minutes": "{minutes} min",
+      "learnSpellTimeHours": "{hours} h",
+      "learnSpellTimeHoursMinutes": "{hours} h {minutes} min",
+      "learnSpellYes": "Nauka zaklęcia",
+      "no": "Nie",
+      "spellNotEligible": "Zaklęcie „{spellName}” nie spełnia wymagań wynikających z atutów dla tej sekcji rzucania zaklęć.",
+      "traditionMismatch": "Tradycje zaklęcia „{spellName}” to {traditions}. Twoja postać nie ma pasującej sekcji rzucania zaklęć.",
+      "traditionMismatchOverride": "Tradycje zaklęcia „{spellName}” to {traditions}. Twoja postać nie ma pasującej sekcji rzucania zaklęć. Czy mimo to nauczyć się zaklęcia?",
+      "traditionOverrideChat": "<strong>{actorName}</strong> pomija ograniczenie tradycji i uczy się zaklęcia <em>{spellName}</em> ({traditions}).",
+      "yes": "Tak"
+    },
+    "spellLearn": {
+      "batchLearnSingleError": "Nie udało się przetworzyć zaklęcia „{spellName}”. Szczegóły znajdziesz w konsoli (F12).",
+      "learnSpellDialogEntry": "Zaklęcie zostanie dodane do sekcji <strong>{entryName}</strong> ({tradition}, {type}).",
+      "noTradition": "nie",
+      "overrideLearnFailureMessage": "Próba opanowania zaklęcia „{spellName}” na poziomie {level} nie powiodła się. Czy zignorować to oznaczenie i nauczyć się zaklęcia teraz?",
+      "overrideLearnFailureBatchMessage": "Na obecnym poziomie nie udało się opanować co najmniej jednego z tych zaklęć: {spellName}. Czy zignorować oznaczenia niepowodzenia i nauczyć się tych zaklęć teraz?",
+      "overrideLearnFailureNo": "Nie, zachowaj oznaczenie",
+      "overrideLearnFailureTitle": "Pomiń wcześniejsze niepowodzenie nauki",
+      "overrideLearnFailureYes": "Tak, naucz się teraz",
+      "learnFromScrollTitle": "Nauczyć się zaklęcia ze zwoju?",
+      "learnFromScrollMessage": "Czy chcesz nauczyć się zaklęcia „{spellName}” z tego zwoju?",
+      "scrollMystified": "Ten zwój nie został zidentyfikowany. Zidentyfikuj go przed próbą nauki zaklęcia.",
+      "pickEntryTitle": "Wybierz sekcję rzucania zaklęć",
+      "pickEntryMessage": "Znaleziono kilka pasujących sekcji rzucania zaklęć. Do której dodać to zaklęcie?",
+      "learnFromScrollButton": "Naucz się zaklęcia ze zwoju",
+      "entryTypeFocus": "skupienia",
+      "entryTypeSpontaneous": "spontaniczne",
+      "entryTypePrepared": "przygotowane",
+      "entryTypeSpellcasting": "rzucanie zaklęć"
     }
   }
 }
